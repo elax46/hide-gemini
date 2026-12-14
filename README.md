@@ -99,11 +99,10 @@ This writes one zip per browser to `dist/`.
 This project is a fork and builds on the work of others:
 
 - **Original base (up to 1.4.0):** the extension as shared on the [Linus Tech Tips forum](https://linustechtips.com/), published with the original author's permission.
-- **Versions 1.5.0 and 1.6.0:** the features added in these releases come from [Dev-sudoreview/hide-gemini-extension](https://github.com/Dev-sudoreview/hide-gemini-extension):
-  - 1.5.0: toolbar popup, broken-rule warnings, element picker and per-browser packages.
-  - 1.6.0: Gmail AI summaries and suggested replies, Chat, Meet and Calendar rules, and "Web results only".
+- **Versions 1.5.0 and 1.6.0:** the features added in these releases come from [Dev-sudoreview/hide-gemini-extension](https://github.com/Dev-sudoreview/hide-gemini-extension)
 
 Some Gmail and Chat selectors come from [Stevo's AI Blocklist](https://github.com/Stevoisiak/Stevos-GenAI-Blocklist) (MIT).
+
 ## Disclaimer
 
 This project is not affiliated with or endorsed by Google. Gemini and Google Workspace are trademarks of Google LLC.
