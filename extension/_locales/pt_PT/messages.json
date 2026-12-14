@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Ocultar o Gemini no Google Workspace"
+  },
+  "extDesc": {
+    "message": "Oculta o Gemini e elementos de IA no Documentos, Folhas de cálculo, Apresentações, Drive, Gmail, Chat, Meet, Agenda e Pesquisa."
+  },
+  "actionTitle": {
+    "message": "Ocultar Gemini"
+  },
+  "hideAll": {
+    "message": "Ocultar o Gemini em todo o lado"
+  },
+  "unsupported": {
+    "message": "Nada a fazer neste separador. Se for uma página Google compatível, recarregue-a uma vez."
+  },
+  "pauseOn": {
+    "message": "Pausar em $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Itens ocultos nesta página: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Nada está a ser ocultado nesta página."
+  },
+  "mayBroken": {
+    "message": "Pode ter deixado de funcionar: $P1$. Use «Ocultar um elemento» como solução provisória.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "verificar"
+  },
+  "found": {
+    "message": "$P1$ encontrados",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Ocultar um elemento…"
+  },
+  "undo": {
+    "message": "Anular a última ocultação personalizada"
+  },
+  "allSettings": {
+    "message": "Todas as definições"
+  },
+  "lead": {
+    "message": "Os itens assinalados são ocultados. As alterações são guardadas automaticamente e aplicam-se aos separadores abertos sem recarregar."
+  },
+  "customTitle": {
+    "message": "As suas ocultações personalizadas"
+  },
+  "customNone": {
+    "message": "Ainda nenhuma. Abra o pop-up da extensão numa página Google e escolha «Ocultar um elemento»."
+  },
+  "remove": {
+    "message": "Remover"
+  },
+  "saved": {
+    "message": "Guardado"
+  },
+  "note": {
+    "message": "Se a Google mudar o nome dos elementos da página, uma regra pode deixar de funcionar. Atualize a extensão ou indique que item deixou de ser ocultado."
+  },
+  "pickerTip": {
+    "message": "Clique no elemento a ocultar. Prima Esc para cancelar."
+  },
+  "saveFailed": {
+    "message": "Não foi possível guardar esta regra. Remova algumas regras personalizadas na página de opções e tente novamente."
+  },
+  "l_panel": {
+    "message": "Painel lateral do Gemini"
+  },
+  "l_askbutton": {
+    "message": "Botão «Perguntar ao Gemini»"
+  },
+  "l_bottombar": {
+    "message": "Barra inferior do Documentos"
+  },
+  "l_refine": {
+    "message": "Botão «Refinar» do pop-up"
+  },
+  "l_menus": {
+    "message": "Entradas do Gemini nos menus"
+  },
+  "l_listen": {
+    "message": "«Ouvir este separador»"
+  },
+  "l_sidetools": {
+    "message": "Botões de IA na barra lateral do Apresentações"
+  },
+  "l_drivechip": {
+    "message": "Chip «Perguntar ao Gemini» do Drive"
+  },
+  "l_drivemenu": {
+    "message": "Entrada do Gemini no menu de contexto do Drive"
+  },
+  "l_compose": {
+    "message": "«Ajudar-me a escrever»"
+  },
+  "l_gmailsummary": {
+    "message": "Resumos de IA do Gmail"
+  },
+  "l_smartreply": {
+    "message": "Respostas sugeridas do Gmail"
+  },
+  "l_overview": {
+    "message": "Vista geral de IA"
+  },
+  "l_aimode": {
+    "message": "Botão e separador «Modo IA»"
+  },
+  "l_webonly": {
+    "message": "Apenas resultados Web"
+  },
+  "l_chatai": {
+    "message": "Resumos de IA do Chat"
+  },
+  "l_meetai": {
+    "message": "Botões do Gemini no Meet"
+  },
+  "l_calendarai": {
+    "message": "Botões do Gemini na Agenda"
+  },
+  "l_sidebar": {
+    "message": "Barra lateral do google.com"
+  }
+}

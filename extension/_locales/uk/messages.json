@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Приховати Gemini в Google Workspace"
+  },
+  "extDesc": {
+    "message": "Приховує Gemini та елементи ШІ в Документах, Таблицях, Презентаціях, Диску, Gmail, Чаті, Meet, Календарі та Пошуку."
+  },
+  "actionTitle": {
+    "message": "Приховати Gemini"
+  },
+  "hideAll": {
+    "message": "Приховати Gemini всюди"
+  },
+  "unsupported": {
+    "message": "На цій вкладці нічого робити. Якщо це підтримувана сторінка Google, оновіть її один раз."
+  },
+  "pauseOn": {
+    "message": "Призупинити на $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Прихованих елементів на цій сторінці: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "На цій сторінці нічого не приховано."
+  },
+  "mayBroken": {
+    "message": "Можливо, перестало працювати: $P1$. Тимчасово скористайтеся «Приховати елемент».",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "перевірити"
+  },
+  "found": {
+    "message": "Знайдено: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Приховати елемент…"
+  },
+  "undo": {
+    "message": "Скасувати останнє приховування"
+  },
+  "allSettings": {
+    "message": "Усі налаштування"
+  },
+  "lead": {
+    "message": "Позначені елементи приховуються. Зміни зберігаються автоматично й застосовуються у відкритих вкладках без перезавантаження."
+  },
+  "customTitle": {
+    "message": "Ваші приховані елементи"
+  },
+  "customNone": {
+    "message": "Поки що немає. Відкрийте вікно розширення на сторінці Google і виберіть «Приховати елемент»."
+  },
+  "remove": {
+    "message": "Видалити"
+  },
+  "saved": {
+    "message": "Збережено"
+  },
+  "note": {
+    "message": "Якщо Google перейменує елементи сторінки, правило може перестати працювати. Оновіть розширення або повідомте, який елемент більше не приховується."
+  },
+  "pickerTip": {
+    "message": "Клацніть елемент, який потрібно приховати. Esc — скасувати."
+  },
+  "saveFailed": {
+    "message": "Не вдалося зберегти правило. Видаліть кілька власних правил на сторінці налаштувань і повторіть спробу."
+  },
+  "l_panel": {
+    "message": "Бічна панель Gemini"
+  },
+  "l_askbutton": {
+    "message": "Кнопка «Запитати Gemini»"
+  },
+  "l_bottombar": {
+    "message": "Нижня панель у Документах"
+  },
+  "l_refine": {
+    "message": "Кнопка «Покращити» у спливному меню"
+  },
+  "l_menus": {
+    "message": "Пункти Gemini в меню"
+  },
+  "l_listen": {
+    "message": "«Слухати цю вкладку»"
+  },
+  "l_sidetools": {
+    "message": "Кнопки ШІ в бічній панелі Презентацій"
+  },
+  "l_drivechip": {
+    "message": "Чип «Запитати Gemini» на Диску"
+  },
+  "l_drivemenu": {
+    "message": "Пункт Gemini в контекстному меню Диска"
+  },
+  "l_compose": {
+    "message": "«Допоможи мені написати»"
+  },
+  "l_gmailsummary": {
+    "message": "Підсумки ШІ в Gmail"
+  },
+  "l_smartreply": {
+    "message": "Запропоновані відповіді в Gmail"
+  },
+  "l_overview": {
+    "message": "Огляд від ШІ"
+  },
+  "l_aimode": {
+    "message": "Кнопка й вкладка «Режим ШІ»"
+  },
+  "l_webonly": {
+    "message": "Лише вебрезультати"
+  },
+  "l_chatai": {
+    "message": "Підсумки ШІ в Чаті"
+  },
+  "l_meetai": {
+    "message": "Кнопки Gemini в Meet"
+  },
+  "l_calendarai": {
+    "message": "Кнопки Gemini в Календарі"
+  },
+  "l_sidebar": {
+    "message": "Бічна панель на google.com"
+  }
+}

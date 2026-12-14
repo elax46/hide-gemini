@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Nascondi Gemini in Google Workspace"
+  },
+  "extDesc": {
+    "message": "Nasconde Gemini e gli elementi IA in Documenti, Fogli, Presentazioni, Drive, Gmail, Chat, Meet, Calendar e nella Ricerca Google."
+  },
+  "actionTitle": {
+    "message": "Nascondi Gemini"
+  },
+  "hideAll": {
+    "message": "Nascondi Gemini ovunque"
+  },
+  "unsupported": {
+    "message": "Niente da fare in questa scheda. Se è una pagina Google supportata, ricaricala una volta."
+  },
+  "pauseOn": {
+    "message": "Metti in pausa su $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Elementi nascosti in questa pagina: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Nessun elemento nascosto in questa pagina."
+  },
+  "mayBroken": {
+    "message": "Potrebbe aver smesso di funzionare: $P1$. Usa «Nascondi un elemento» come soluzione temporanea.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "verifica"
+  },
+  "found": {
+    "message": "$P1$ trovati",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Nascondi un elemento…"
+  },
+  "undo": {
+    "message": "Annulla l'ultimo elemento nascosto"
+  },
+  "allSettings": {
+    "message": "Tutte le impostazioni"
+  },
+  "lead": {
+    "message": "Gli elementi selezionati vengono nascosti. Le modifiche si salvano automaticamente e si applicano alle schede aperte senza ricaricare."
+  },
+  "customTitle": {
+    "message": "I tuoi elementi nascosti"
+  },
+  "customNone": {
+    "message": "Ancora nessuno. Apri il popup della barra degli strumenti in una pagina Google e scegli «Nascondi un elemento»."
+  },
+  "remove": {
+    "message": "Rimuovi"
+  },
+  "saved": {
+    "message": "Salvato"
+  },
+  "note": {
+    "message": "Se Google rinomina gli elementi della pagina, una regola può smettere di funzionare. Aggiorna l'estensione o segnala quale elemento non viene più nascosto."
+  },
+  "pickerTip": {
+    "message": "Fai clic sull'elemento da nascondere. Premi Esc per annullare."
+  },
+  "saveFailed": {
+    "message": "Impossibile salvare questa regola. Rimuovi alcune regole personalizzate nella pagina delle opzioni e riprova."
+  },
+  "l_panel": {
+    "message": "Pannello laterale di Gemini"
+  },
+  "l_askbutton": {
+    "message": "Pulsante «Chiedi a Gemini»"
+  },
+  "l_bottombar": {
+    "message": "Barra inferiore di Documenti"
+  },
+  "l_refine": {
+    "message": "Pulsante «Perfeziona» nel popup"
+  },
+  "l_menus": {
+    "message": "Voci di Gemini nei menu"
+  },
+  "l_listen": {
+    "message": "«Ascolta questa scheda»"
+  },
+  "l_sidetools": {
+    "message": "Pulsanti IA nella barra laterale di Presentazioni"
+  },
+  "l_drivechip": {
+    "message": "Chip «Chiedi a Gemini» in Drive"
+  },
+  "l_drivemenu": {
+    "message": "Voce Gemini nel menu contestuale di Drive"
+  },
+  "l_compose": {
+    "message": "«Aiutami a scrivere»"
+  },
+  "l_gmailsummary": {
+    "message": "Riepiloghi IA di Gmail"
+  },
+  "l_smartreply": {
+    "message": "Risposte suggerite di Gmail"
+  },
+  "l_overview": {
+    "message": "Panoramica AI"
+  },
+  "l_aimode": {
+    "message": "Pulsante e scheda «AI Mode»"
+  },
+  "l_webonly": {
+    "message": "Solo risultati web"
+  },
+  "l_chatai": {
+    "message": "Riepiloghi IA di Chat"
+  },
+  "l_meetai": {
+    "message": "Pulsanti Gemini di Meet"
+  },
+  "l_calendarai": {
+    "message": "Pulsanti Gemini di Calendar"
+  },
+  "l_sidebar": {
+    "message": "Barra laterale di google.com"
+  }
+}

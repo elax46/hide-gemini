@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Gemini verbergen in Google Workspace"
+  },
+  "extDesc": {
+    "message": "Verbergt Gemini en AI-elementen in Documenten, Spreadsheets, Presentaties, Drive, Gmail, Chat, Meet, Agenda en Zoeken."
+  },
+  "actionTitle": {
+    "message": "Gemini verbergen"
+  },
+  "hideAll": {
+    "message": "Gemini overal verbergen"
+  },
+  "unsupported": {
+    "message": "Niets te doen op dit tabblad. Is het een ondersteunde Google-pagina, laad die dan één keer opnieuw."
+  },
+  "pauseOn": {
+    "message": "Pauzeren op $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Verborgen items op deze pagina: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Er wordt niets verborgen op deze pagina."
+  },
+  "mayBroken": {
+    "message": "Werkt mogelijk niet meer: $P1$. Gebruik tijdelijk ‘Element verbergen’.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "controleren"
+  },
+  "found": {
+    "message": "$P1$ gevonden",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Element verbergen…"
+  },
+  "undo": {
+    "message": "Laatste eigen verberging ongedaan maken"
+  },
+  "allSettings": {
+    "message": "Alle instellingen"
+  },
+  "lead": {
+    "message": "Aangevinkte items worden verborgen. Wijzigingen worden automatisch opgeslagen en gelden direct voor geopende tabbladen."
+  },
+  "customTitle": {
+    "message": "Je eigen verbergingen"
+  },
+  "customNone": {
+    "message": "Nog geen. Open de extensiepopup op een Google-pagina en kies ‘Element verbergen’."
+  },
+  "remove": {
+    "message": "Verwijderen"
+  },
+  "saved": {
+    "message": "Opgeslagen"
+  },
+  "note": {
+    "message": "Als Google elementen van de pagina hernoemt, kan een regel niet meer werken. Werk de extensie bij of meld welk item niet meer wordt verborgen."
+  },
+  "pickerTip": {
+    "message": "Klik op het element dat je wilt verbergen. Druk op Esc om te annuleren."
+  },
+  "saveFailed": {
+    "message": "Deze regel kon niet worden opgeslagen. Verwijder enkele eigen regels op de opties-pagina en probeer het opnieuw."
+  },
+  "l_panel": {
+    "message": "Gemini-zijpaneel"
+  },
+  "l_askbutton": {
+    "message": "Knop ‘Vraag het aan Gemini’"
+  },
+  "l_bottombar": {
+    "message": "Onderbalk in Documenten"
+  },
+  "l_refine": {
+    "message": "Knop ‘Verfijnen’ in de selectiepopup"
+  },
+  "l_menus": {
+    "message": "Gemini-items in menu’s"
+  },
+  "l_listen": {
+    "message": "‘Dit tabblad beluisteren’"
+  },
+  "l_sidetools": {
+    "message": "AI-knoppen in de zijbalk van Presentaties"
+  },
+  "l_drivechip": {
+    "message": "Drive-chip ‘Vraag het aan Gemini’"
+  },
+  "l_drivemenu": {
+    "message": "Gemini-item in het Drive-contextmenu"
+  },
+  "l_compose": {
+    "message": "‘Help me schrijven’"
+  },
+  "l_gmailsummary": {
+    "message": "AI-samenvattingen in Gmail"
+  },
+  "l_smartreply": {
+    "message": "Voorgestelde antwoorden in Gmail"
+  },
+  "l_overview": {
+    "message": "AI-overzicht"
+  },
+  "l_aimode": {
+    "message": "Knop en tabblad ‘AI-modus’"
+  },
+  "l_webonly": {
+    "message": "Alleen webresultaten"
+  },
+  "l_chatai": {
+    "message": "AI-samenvattingen in Chat"
+  },
+  "l_meetai": {
+    "message": "Gemini-knoppen in Meet"
+  },
+  "l_calendarai": {
+    "message": "Gemini-knoppen in Agenda"
+  },
+  "l_sidebar": {
+    "message": "Zijbalk op google.com"
+  }
+}

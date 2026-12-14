@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Skjul Gemini i Google Workspace"
+  },
+  "extDesc": {
+    "message": "Skjuler Gemini og KI-elementer i Dokumenter, Regneark, Presentasjoner, Disk, Gmail, Chat, Meet, Kalender og Søk."
+  },
+  "actionTitle": {
+    "message": "Skjul Gemini"
+  },
+  "hideAll": {
+    "message": "Skjul Gemini overalt"
+  },
+  "unsupported": {
+    "message": "Ingenting å gjøre i denne fanen. Hvis det er en støttet Google-side, last den inn på nytt én gang."
+  },
+  "pauseOn": {
+    "message": "Sett på pause på $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Skjulte elementer på denne siden: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Ingenting skjules på denne siden."
+  },
+  "mayBroken": {
+    "message": "Kan ha sluttet å fungere: $P1$. Bruk «Skjul et element» som midlertidig løsning.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "sjekk"
+  },
+  "found": {
+    "message": "$P1$ funnet",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Skjul et element…"
+  },
+  "undo": {
+    "message": "Angre siste egne skjuling"
+  },
+  "allSettings": {
+    "message": "Alle innstillinger"
+  },
+  "lead": {
+    "message": "Merkede elementer skjules. Endringer lagres automatisk og gjelder åpne faner uten ny innlasting."
+  },
+  "customTitle": {
+    "message": "Dine egne skjulinger"
+  },
+  "customNone": {
+    "message": "Ingen ennå. Åpne utvidelsens popup på en Google-side og velg «Skjul et element»."
+  },
+  "remove": {
+    "message": "Fjern"
+  },
+  "saved": {
+    "message": "Lagret"
+  },
+  "note": {
+    "message": "Hvis Google gir sideelementer nye navn, kan en regel slutte å virke. Oppdater utvidelsen eller meld fra om hvilket element som ikke lenger skjules."
+  },
+  "pickerTip": {
+    "message": "Klikk på elementet som skal skjules. Trykk Esc for å avbryte."
+  },
+  "saveFailed": {
+    "message": "Kunne ikke lagre regelen. Fjern noen egne regler på innstillingssiden og prøv igjen."
+  },
+  "l_panel": {
+    "message": "Geminis sidepanel"
+  },
+  "l_askbutton": {
+    "message": "Knappen «Spør Gemini»"
+  },
+  "l_bottombar": {
+    "message": "Nedre linje i Dokumenter"
+  },
+  "l_refine": {
+    "message": "Knappen «Finpuss» i markeringspopupen"
+  },
+  "l_menus": {
+    "message": "Gemini-valg i menyer"
+  },
+  "l_listen": {
+    "message": "«Lytt til denne fanen»"
+  },
+  "l_sidetools": {
+    "message": "KI-knapper i sidepanelet i Presentasjoner"
+  },
+  "l_drivechip": {
+    "message": "Disk-brikken «Spør Gemini»"
+  },
+  "l_drivemenu": {
+    "message": "Gemini-valg i Disks høyreklikkmeny"
+  },
+  "l_compose": {
+    "message": "«Hjelp meg å skrive»"
+  },
+  "l_gmailsummary": {
+    "message": "KI-sammendrag i Gmail"
+  },
+  "l_smartreply": {
+    "message": "Foreslåtte svar i Gmail"
+  },
+  "l_overview": {
+    "message": "KI-oversikt"
+  },
+  "l_aimode": {
+    "message": "Knappen og fanen «KI-modus»"
+  },
+  "l_webonly": {
+    "message": "Bare nettresultater"
+  },
+  "l_chatai": {
+    "message": "KI-sammendrag i Chat"
+  },
+  "l_meetai": {
+    "message": "Gemini-knapper i Meet"
+  },
+  "l_calendarai": {
+    "message": "Gemini-knapper i Kalender"
+  },
+  "l_sidebar": {
+    "message": "Sidepanel på google.com"
+  }
+}

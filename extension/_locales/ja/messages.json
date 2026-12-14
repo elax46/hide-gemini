@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Google Workspace で Gemini を非表示にする"
+  },
+  "extDesc": {
+    "message": "ドキュメント、スプレッドシート、スライド、ドライブ、Gmail、Chat、Meet、カレンダー、検索の Gemini と AI 要素を非表示にします。"
+  },
+  "actionTitle": {
+    "message": "Gemini を非表示"
+  },
+  "hideAll": {
+    "message": "すべての場所で Gemini を非表示"
+  },
+  "unsupported": {
+    "message": "このタブでは何もする必要はありません。対応する Google ページの場合は、一度再読み込みしてください。"
+  },
+  "pauseOn": {
+    "message": "$P1$ で一時停止",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "このページで非表示にした項目: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "このページでは何も非表示にしていません。"
+  },
+  "mayBroken": {
+    "message": "動作しなくなった可能性があります: $P1$。暫定対応として「要素を非表示」を使ってください。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "要確認"
+  },
+  "found": {
+    "message": "$P1$ 件見つかりました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "要素を非表示…"
+  },
+  "undo": {
+    "message": "直前のカスタム非表示を元に戻す"
+  },
+  "allSettings": {
+    "message": "すべての設定"
+  },
+  "lead": {
+    "message": "チェックした項目が非表示になります。変更は自動で保存され、開いているタブにも再読み込みなしで反映されます。"
+  },
+  "customTitle": {
+    "message": "カスタム非表示"
+  },
+  "customNone": {
+    "message": "まだありません。Google のページでツールバーのポップアップを開き、「要素を非表示」を選んでください。"
+  },
+  "remove": {
+    "message": "削除"
+  },
+  "saved": {
+    "message": "保存しました"
+  },
+  "note": {
+    "message": "Google がページ要素の名前を変更すると、ルールが動作しなくなることがあります。拡張機能を更新するか、非表示にならなくなった項目を報告してください。"
+  },
+  "pickerTip": {
+    "message": "非表示にする要素をクリックしてください。Esc でキャンセルします。"
+  },
+  "saveFailed": {
+    "message": "このルールを保存できませんでした。オプションページでカスタムルールをいくつか削除して、もう一度お試しください。"
+  },
+  "l_panel": {
+    "message": "Gemini サイドパネル"
+  },
+  "l_askbutton": {
+    "message": "「Gemini に聞く」ボタン"
+  },
+  "l_bottombar": {
+    "message": "ドキュメントの下部バー"
+  },
+  "l_refine": {
+    "message": "選択ポップアップの「調整」ボタン"
+  },
+  "l_menus": {
+    "message": "メニュー内の Gemini 項目"
+  },
+  "l_listen": {
+    "message": "「このタブを読み上げる」"
+  },
+  "l_sidetools": {
+    "message": "スライドのサイドバーの AI ボタン"
+  },
+  "l_drivechip": {
+    "message": "ドライブの「Gemini に聞く」チップ"
+  },
+  "l_drivemenu": {
+    "message": "ドライブの右クリックメニューの Gemini 項目"
+  },
+  "l_compose": {
+    "message": "「文章作成をサポート」"
+  },
+  "l_gmailsummary": {
+    "message": "Gmail の AI 要約"
+  },
+  "l_smartreply": {
+    "message": "Gmail の返信候補"
+  },
+  "l_overview": {
+    "message": "AI による概要"
+  },
+  "l_aimode": {
+    "message": "「AI モード」のボタンとタブ"
+  },
+  "l_webonly": {
+    "message": "ウェブの検索結果のみ"
+  },
+  "l_chatai": {
+    "message": "Chat の AI 要約"
+  },
+  "l_meetai": {
+    "message": "Meet の Gemini ボタン"
+  },
+  "l_calendarai": {
+    "message": "カレンダーの Gemini ボタン"
+  },
+  "l_sidebar": {
+    "message": "google.com のサイドバー"
+  }
+}

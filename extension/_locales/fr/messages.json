@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Masquer Gemini dans Google Workspace"
+  },
+  "extDesc": {
+    "message": "Masque Gemini et les éléments d'IA dans Docs, Sheets, Slides, Drive, Gmail, Chat, Meet, Agenda et la Recherche."
+  },
+  "actionTitle": {
+    "message": "Masquer Gemini"
+  },
+  "hideAll": {
+    "message": "Masquer Gemini partout"
+  },
+  "unsupported": {
+    "message": "Rien à faire dans cet onglet. S'il s'agit d'une page Google prise en charge, rechargez-la une fois."
+  },
+  "pauseOn": {
+    "message": "Mettre en pause sur $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Éléments masqués sur cette page : $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Rien n'est masqué sur cette page."
+  },
+  "mayBroken": {
+    "message": "A peut-être cessé de fonctionner : $P1$. Utilisez « Masquer un élément » en attendant.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "à vérifier"
+  },
+  "found": {
+    "message": "$P1$ trouvé(s)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Masquer un élément…"
+  },
+  "undo": {
+    "message": "Annuler le dernier masquage personnalisé"
+  },
+  "allSettings": {
+    "message": "Tous les paramètres"
+  },
+  "lead": {
+    "message": "Les éléments cochés sont masqués. Les modifications sont enregistrées automatiquement et s'appliquent aux onglets ouverts sans rechargement."
+  },
+  "customTitle": {
+    "message": "Vos masquages personnalisés"
+  },
+  "customNone": {
+    "message": "Aucun pour l'instant. Ouvrez la fenêtre de l'extension sur une page Google et choisissez « Masquer un élément »."
+  },
+  "remove": {
+    "message": "Supprimer"
+  },
+  "saved": {
+    "message": "Enregistré"
+  },
+  "note": {
+    "message": "Si Google renomme des éléments de page, une règle peut cesser de fonctionner. Mettez l'extension à jour ou signalez l'élément qui n'est plus masqué."
+  },
+  "pickerTip": {
+    "message": "Cliquez sur l'élément à masquer. Appuyez sur Échap pour annuler."
+  },
+  "saveFailed": {
+    "message": "Impossible d'enregistrer cette règle. Supprimez des règles personnalisées dans la page d'options et réessayez."
+  },
+  "l_panel": {
+    "message": "Panneau latéral Gemini"
+  },
+  "l_askbutton": {
+    "message": "Bouton « Demander à Gemini »"
+  },
+  "l_bottombar": {
+    "message": "Barre inférieure de Docs"
+  },
+  "l_refine": {
+    "message": "Bouton « Affiner » de la fenêtre de sélection"
+  },
+  "l_menus": {
+    "message": "Entrées Gemini dans les menus"
+  },
+  "l_listen": {
+    "message": "« Écouter cet onglet »"
+  },
+  "l_sidetools": {
+    "message": "Boutons d'IA du panneau latéral de Slides"
+  },
+  "l_drivechip": {
+    "message": "Puce « Demander à Gemini » de Drive"
+  },
+  "l_drivemenu": {
+    "message": "Entrée Gemini du menu contextuel de Drive"
+  },
+  "l_compose": {
+    "message": "« Aide-moi à écrire »"
+  },
+  "l_gmailsummary": {
+    "message": "Résumés IA de Gmail"
+  },
+  "l_smartreply": {
+    "message": "Réponses suggérées de Gmail"
+  },
+  "l_overview": {
+    "message": "Aperçu IA"
+  },
+  "l_aimode": {
+    "message": "Bouton et onglet « Mode IA »"
+  },
+  "l_webonly": {
+    "message": "Résultats web uniquement"
+  },
+  "l_chatai": {
+    "message": "Résumés IA de Chat"
+  },
+  "l_meetai": {
+    "message": "Boutons Gemini de Meet"
+  },
+  "l_calendarai": {
+    "message": "Boutons Gemini d'Agenda"
+  },
+  "l_sidebar": {
+    "message": "Barre latérale de google.com"
+  }
+}

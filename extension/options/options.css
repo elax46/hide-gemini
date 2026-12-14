@@ -1,0 +1,20 @@
+:root {
+  --bg: #ffffff; --fg: #1f1f1f; --muted: #5f6368; --card: #f6f8fc; --line: #dadce0; --accent: #1a73e8;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1b1c1e; --fg: #e8eaed; --muted: #9aa0a6; --card: #25262a; --line: #3c4043; --accent: #8ab4f8; }
+}
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 32px 20px 48px; }
+h1 { font-size: 22px; margin: 0 0 6px; }
+h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 0 0 8px; }
+.lead, .note { color: var(--muted); }
+.group { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 16px 0; }
+label { display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; cursor: pointer; }
+input[type=checkbox] { margin-top: 4px; accent-color: var(--accent); width: 16px; height: 16px; }
+.name { display: block; }
+.desc { display: block; font-size: 13px; color: var(--muted); }
+#status { height: 20px; color: var(--accent); }
+.rule { display: flex; gap: 10px; align-items: center; padding: 6px 0; }
+.rule span { flex: 1; font: 12px/1.4 ui-monospace, monospace; overflow-wrap: anywhere; }

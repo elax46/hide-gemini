@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Sembunyikan Gemini dalam Google Workspace"
+  },
+  "extDesc": {
+    "message": "Menyembunyikan Gemini dan elemen AI dalam Dokumen, Helaian, Slaid, Drive, Gmail, Chat, Meet, Kalendar dan Carian."
+  },
+  "actionTitle": {
+    "message": "Sembunyikan Gemini"
+  },
+  "hideAll": {
+    "message": "Sembunyikan Gemini di mana-mana"
+  },
+  "unsupported": {
+    "message": "Tiada apa-apa untuk dilakukan pada tab ini. Jika ini halaman Google yang disokong, muat semula sekali."
+  },
+  "pauseOn": {
+    "message": "Jeda pada $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Item tersembunyi pada halaman ini: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Tiada apa-apa yang disembunyikan pada halaman ini."
+  },
+  "mayBroken": {
+    "message": "Mungkin telah berhenti berfungsi: $P1$. Gunakan «Sembunyikan elemen» sebagai penyelesaian sementara.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "semak"
+  },
+  "found": {
+    "message": "$P1$ ditemui",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Sembunyikan elemen…"
+  },
+  "undo": {
+    "message": "Buat asal penyembunyian tersuai terakhir"
+  },
+  "allSettings": {
+    "message": "Semua tetapan"
+  },
+  "lead": {
+    "message": "Item yang ditandakan disembunyikan. Perubahan disimpan secara automatik dan digunakan pada tab terbuka tanpa muat semula."
+  },
+  "customTitle": {
+    "message": "Penyembunyian tersuai anda"
+  },
+  "customNone": {
+    "message": "Belum ada. Buka pop timbul sambungan pada halaman Google dan pilih «Sembunyikan elemen»."
+  },
+  "remove": {
+    "message": "Alih keluar"
+  },
+  "saved": {
+    "message": "Disimpan"
+  },
+  "note": {
+    "message": "Jika Google menukar nama elemen halaman, peraturan mungkin berhenti berfungsi. Kemas kini sambungan atau laporkan item yang tidak lagi disembunyikan."
+  },
+  "pickerTip": {
+    "message": "Klik elemen yang ingin disembunyikan. Tekan Esc untuk membatalkan."
+  },
+  "saveFailed": {
+    "message": "Peraturan ini tidak dapat disimpan. Alih keluar beberapa peraturan tersuai pada halaman pilihan dan cuba lagi."
+  },
+  "l_panel": {
+    "message": "Panel sisi Gemini"
+  },
+  "l_askbutton": {
+    "message": "Butang «Tanya Gemini»"
+  },
+  "l_bottombar": {
+    "message": "Bar bawah Dokumen"
+  },
+  "l_refine": {
+    "message": "Butang «Murnikan» pada pop timbul pilihan"
+  },
+  "l_menus": {
+    "message": "Entri Gemini dalam menu"
+  },
+  "l_listen": {
+    "message": "«Dengar tab ini»"
+  },
+  "l_sidetools": {
+    "message": "Butang AI pada bar sisi Slaid"
+  },
+  "l_drivechip": {
+    "message": "Cip «Tanya Gemini» Drive"
+  },
+  "l_drivemenu": {
+    "message": "Entri Gemini dalam menu klik kanan Drive"
+  },
+  "l_compose": {
+    "message": "«Bantu saya menulis»"
+  },
+  "l_gmailsummary": {
+    "message": "Ringkasan AI Gmail"
+  },
+  "l_smartreply": {
+    "message": "Balasan dicadangkan Gmail"
+  },
+  "l_overview": {
+    "message": "Gambaran Keseluruhan AI"
+  },
+  "l_aimode": {
+    "message": "Butang dan tab «Mod AI»"
+  },
+  "l_webonly": {
+    "message": "Hasil web sahaja"
+  },
+  "l_chatai": {
+    "message": "Ringkasan AI Chat"
+  },
+  "l_meetai": {
+    "message": "Butang Gemini dalam Meet"
+  },
+  "l_calendarai": {
+    "message": "Butang Gemini dalam Kalendar"
+  },
+  "l_sidebar": {
+    "message": "Bar sisi google.com"
+  }
+}

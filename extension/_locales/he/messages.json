@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "הסתרת Gemini ב-Google Workspace"
+  },
+  "extDesc": {
+    "message": "מסתיר את Gemini ורכיבי AI ב-Docs, Sheets, Slides, Drive, Gmail, Chat, Meet, יומן וחיפוש."
+  },
+  "actionTitle": {
+    "message": "הסתרת Gemini"
+  },
+  "hideAll": {
+    "message": "הסתרת Gemini בכל מקום"
+  },
+  "unsupported": {
+    "message": "אין מה לעשות בלשונית הזו. אם זה דף Google נתמך, כדאי לרענן אותו פעם אחת."
+  },
+  "pauseOn": {
+    "message": "השהיה ב-$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "פריטים מוסתרים בדף הזה: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "שום דבר לא מוסתר בדף הזה."
+  },
+  "mayBroken": {
+    "message": "ייתכן שהפסיק לפעול: $P1$. אפשר להשתמש זמנית ב“הסתרת רכיב”.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "לבדיקה"
+  },
+  "found": {
+    "message": "נמצאו $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "הסתרת רכיב…"
+  },
+  "undo": {
+    "message": "ביטול ההסתרה האישית האחרונה"
+  },
+  "allSettings": {
+    "message": "כל ההגדרות"
+  },
+  "lead": {
+    "message": "פריטים מסומנים מוסתרים. השינויים נשמרים אוטומטית ומשפיעים על לשוניות פתוחות בלי רענון."
+  },
+  "customTitle": {
+    "message": "ההסתרות האישיות שלך"
+  },
+  "customNone": {
+    "message": "עדיין אין. פתחו את החלון הקופץ של התוסף בדף Google ובחרו “הסתרת רכיב”."
+  },
+  "remove": {
+    "message": "הסרה"
+  },
+  "saved": {
+    "message": "נשמר"
+  },
+  "note": {
+    "message": "אם Google משנה שמות של רכיבים בדף, כלל עלול להפסיק לעבוד. עדכנו את התוסף או דווחו איזה פריט כבר לא מוסתר."
+  },
+  "pickerTip": {
+    "message": "לחצו על הרכיב להסתרה. לחצו על Esc לביטול."
+  },
+  "saveFailed": {
+    "message": "לא ניתן היה לשמור את הכלל. הסירו כמה כללים אישיים בדף ההגדרות ונסו שוב."
+  },
+  "l_panel": {
+    "message": "חלונית הצד של Gemini"
+  },
+  "l_askbutton": {
+    "message": "הכפתור “שאל את Gemini”"
+  },
+  "l_bottombar": {
+    "message": "הסרגל התחתון ב-Docs"
+  },
+  "l_refine": {
+    "message": "הכפתור “שיפור” בחלון הבחירה"
+  },
+  "l_menus": {
+    "message": "פריטי Gemini בתפריטים"
+  },
+  "l_listen": {
+    "message": "“האזנה ללשונית הזו”"
+  },
+  "l_sidetools": {
+    "message": "כפתורי AI בסרגל הצד של Slides"
+  },
+  "l_drivechip": {
+    "message": "צ'יפ “שאל את Gemini” ב-Drive"
+  },
+  "l_drivemenu": {
+    "message": "פריט Gemini בתפריט הקליק הימני ב-Drive"
+  },
+  "l_compose": {
+    "message": "“עזרה בכתיבה”"
+  },
+  "l_gmailsummary": {
+    "message": "סיכומי AI ב-Gmail"
+  },
+  "l_smartreply": {
+    "message": "תשובות מוצעות ב-Gmail"
+  },
+  "l_overview": {
+    "message": "סקירת AI"
+  },
+  "l_aimode": {
+    "message": "כפתור ולשונית “מצב AI”"
+  },
+  "l_webonly": {
+    "message": "תוצאות אינטרנט בלבד"
+  },
+  "l_chatai": {
+    "message": "סיכומי AI ב-Chat"
+  },
+  "l_meetai": {
+    "message": "כפתורי Gemini ב-Meet"
+  },
+  "l_calendarai": {
+    "message": "כפתורי Gemini ביומן"
+  },
+  "l_sidebar": {
+    "message": "סרגל הצד ב-google.com"
+  }
+}

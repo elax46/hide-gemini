@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Google Workspace에서 Gemini 숨기기"
+  },
+  "extDesc": {
+    "message": "문서, 스프레드시트, 프레젠테이션, 드라이브, Gmail, Chat, Meet, 캘린더, 검색의 Gemini 및 AI 요소를 숨깁니다."
+  },
+  "actionTitle": {
+    "message": "Gemini 숨기기"
+  },
+  "hideAll": {
+    "message": "모든 곳에서 Gemini 숨기기"
+  },
+  "unsupported": {
+    "message": "이 탭에서는 할 일이 없습니다. 지원되는 Google 페이지라면 한 번 새로고침하세요."
+  },
+  "pauseOn": {
+    "message": "$P1$에서 일시중지",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "이 페이지에서 숨긴 항목: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "이 페이지에서 숨기는 항목이 없습니다."
+  },
+  "mayBroken": {
+    "message": "작동하지 않을 수 있음: $P1$. 임시로 '요소 숨기기'를 사용하세요.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "확인"
+  },
+  "found": {
+    "message": "$P1$개 발견",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "요소 숨기기…"
+  },
+  "undo": {
+    "message": "마지막 맞춤 숨기기 실행취소"
+  },
+  "allSettings": {
+    "message": "모든 설정"
+  },
+  "lead": {
+    "message": "선택한 항목이 숨겨집니다. 변경사항은 자동 저장되며 열려 있는 탭에도 새로고침 없이 적용됩니다."
+  },
+  "customTitle": {
+    "message": "내 맞춤 숨기기"
+  },
+  "customNone": {
+    "message": "아직 없습니다. Google 페이지에서 도구 모음 팝업을 열고 '요소 숨기기'를 선택하세요."
+  },
+  "remove": {
+    "message": "삭제"
+  },
+  "saved": {
+    "message": "저장됨"
+  },
+  "note": {
+    "message": "Google이 페이지 요소 이름을 바꾸면 규칙이 작동하지 않을 수 있습니다. 확장 프로그램을 업데이트하거나 더 이상 숨겨지지 않는 항목을 알려 주세요."
+  },
+  "pickerTip": {
+    "message": "숨길 요소를 클릭하세요. 취소하려면 Esc를 누르세요."
+  },
+  "saveFailed": {
+    "message": "이 규칙을 저장하지 못했습니다. 옵션 페이지에서 맞춤 규칙 일부를 삭제한 후 다시 시도하세요."
+  },
+  "l_panel": {
+    "message": "Gemini 사이드 패널"
+  },
+  "l_askbutton": {
+    "message": "'Gemini에게 물어보기' 버튼"
+  },
+  "l_bottombar": {
+    "message": "문서 하단 바"
+  },
+  "l_refine": {
+    "message": "선택 팝업의 '다듬기' 버튼"
+  },
+  "l_menus": {
+    "message": "메뉴 속 Gemini 항목"
+  },
+  "l_listen": {
+    "message": "'이 탭 듣기'"
+  },
+  "l_sidetools": {
+    "message": "프레젠테이션 사이드바의 AI 버튼"
+  },
+  "l_drivechip": {
+    "message": "드라이브 'Gemini에게 물어보기' 칩"
+  },
+  "l_drivemenu": {
+    "message": "드라이브 마우스 오른쪽 메뉴의 Gemini 항목"
+  },
+  "l_compose": {
+    "message": "'글쓰기 도와줘'"
+  },
+  "l_gmailsummary": {
+    "message": "Gmail AI 요약"
+  },
+  "l_smartreply": {
+    "message": "Gmail 추천 답장"
+  },
+  "l_overview": {
+    "message": "AI 개요"
+  },
+  "l_aimode": {
+    "message": "'AI 모드' 버튼 및 탭"
+  },
+  "l_webonly": {
+    "message": "웹 검색결과만"
+  },
+  "l_chatai": {
+    "message": "Chat AI 요약"
+  },
+  "l_meetai": {
+    "message": "Meet Gemini 버튼"
+  },
+  "l_calendarai": {
+    "message": "캘린더 Gemini 버튼"
+  },
+  "l_sidebar": {
+    "message": "google.com 사이드바"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Sakrij Gemini u Google Workspaceu"
+  },
+  "extDesc": {
+    "message": "Skriva Gemini i elemente umjetne inteligencije u Dokumentima, Tablicama, Prezentacijama, Driveu, Gmailu, Chatu, Meetu, Kalendaru i Pretraživanju."
+  },
+  "actionTitle": {
+    "message": "Sakrij Gemini"
+  },
+  "hideAll": {
+    "message": "Sakrij Gemini svugdje"
+  },
+  "unsupported": {
+    "message": "Na ovoj kartici nema ništa za napraviti. Ako je riječ o podržanoj Google stranici, jednom je ponovno učitajte."
+  },
+  "pauseOn": {
+    "message": "Pauziraj na $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Sakrivene stavke na ovoj stranici: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Na ovoj stranici ništa nije sakriveno."
+  },
+  "mayBroken": {
+    "message": "Možda je prestalo raditi: $P1$. Privremeno upotrijebite «Sakrij element».",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "provjeri"
+  },
+  "found": {
+    "message": "Pronađeno: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Sakrij element…"
+  },
+  "undo": {
+    "message": "Poništi zadnje prilagođeno skrivanje"
+  },
+  "allSettings": {
+    "message": "Sve postavke"
+  },
+  "lead": {
+    "message": "Označene stavke se skrivaju. Promjene se spremaju automatski i primjenjuju na otvorene kartice bez ponovnog učitavanja."
+  },
+  "customTitle": {
+    "message": "Vaša prilagođena skrivanja"
+  },
+  "customNone": {
+    "message": "Još nema nijednog. Otvorite skočni prozor proširenja na Google stranici i odaberite «Sakrij element»."
+  },
+  "remove": {
+    "message": "Ukloni"
+  },
+  "saved": {
+    "message": "Spremljeno"
+  },
+  "note": {
+    "message": "Ako Google preimenuje elemente stranice, pravilo može prestati raditi. Ažurirajte proširenje ili prijavite koja se stavka više ne skriva."
+  },
+  "pickerTip": {
+    "message": "Kliknite element koji želite sakriti. Pritisnite Esc za odustajanje."
+  },
+  "saveFailed": {
+    "message": "Pravilo nije moguće spremiti. Uklonite neka prilagođena pravila na stranici opcija i pokušajte ponovno."
+  },
+  "l_panel": {
+    "message": "Bočna ploča Gemini"
+  },
+  "l_askbutton": {
+    "message": "Gumb «Pitaj Gemini»"
+  },
+  "l_bottombar": {
+    "message": "Donja traka u Dokumentima"
+  },
+  "l_refine": {
+    "message": "Gumb «Doradi» u skočnom prozoru odabira"
+  },
+  "l_menus": {
+    "message": "Stavke Gemini u izbornicima"
+  },
+  "l_listen": {
+    "message": "«Slušaj ovu karticu»"
+  },
+  "l_sidetools": {
+    "message": "Gumbi umjetne inteligencije u bočnoj traci Prezentacija"
+  },
+  "l_drivechip": {
+    "message": "Chip «Pitaj Gemini» u Driveu"
+  },
+  "l_drivemenu": {
+    "message": "Stavka Gemini u izborniku desnog klika u Driveu"
+  },
+  "l_compose": {
+    "message": "«Pomozi mi pisati»"
+  },
+  "l_gmailsummary": {
+    "message": "Sažeci umjetne inteligencije u Gmailu"
+  },
+  "l_smartreply": {
+    "message": "Predloženi odgovori u Gmailu"
+  },
+  "l_overview": {
+    "message": "Pregled umjetne inteligencije"
+  },
+  "l_aimode": {
+    "message": "Gumb i kartica «AI način»"
+  },
+  "l_webonly": {
+    "message": "Samo web-rezultati"
+  },
+  "l_chatai": {
+    "message": "Sažeci umjetne inteligencije u Chatu"
+  },
+  "l_meetai": {
+    "message": "Gumbi Gemini u Meetu"
+  },
+  "l_calendarai": {
+    "message": "Gumbi Gemini u Kalendaru"
+  },
+  "l_sidebar": {
+    "message": "Bočna traka na google.com"
+  }
+}

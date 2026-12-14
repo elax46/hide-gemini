@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Hide Gemini in Google Workspace"
+  },
+  "extDesc": {
+    "message": "Hides Gemini and AI elements in Google Docs, Sheets, Slides, Drive, Gmail, Chat, Meet, Calendar and Search."
+  },
+  "actionTitle": {
+    "message": "Hide Gemini"
+  },
+  "hideAll": {
+    "message": "Hide Gemini everywhere"
+  },
+  "unsupported": {
+    "message": "Nothing to do on this tab. If it is a supported Google page, reload it once."
+  },
+  "pauseOn": {
+    "message": "Pause on $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Hidden items on this page: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Nothing is being hidden on this page."
+  },
+  "mayBroken": {
+    "message": "May have stopped working: $P1$. Use \"Hide an element\" as a stopgap.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "check"
+  },
+  "found": {
+    "message": "$P1$ found",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Hide an element…"
+  },
+  "undo": {
+    "message": "Undo last custom hide"
+  },
+  "allSettings": {
+    "message": "All settings"
+  },
+  "lead": {
+    "message": "Checked items are hidden. Changes save automatically and apply to open tabs without a reload."
+  },
+  "customTitle": {
+    "message": "Your custom hides"
+  },
+  "customNone": {
+    "message": "None yet. Open the toolbar popup on a Google page and choose \"Hide an element\"."
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "note": {
+    "message": "If Google renames its page elements, a rule may stop working. Update the extension or report which item stopped hiding."
+  },
+  "pickerTip": {
+    "message": "Click the element to hide. Press Esc to cancel."
+  },
+  "saveFailed": {
+    "message": "Could not save this rule. Remove some custom rules in the options page and try again."
+  },
+  "l_panel": {
+    "message": "Gemini side panel"
+  },
+  "l_askbutton": {
+    "message": "\"Ask Gemini\" button"
+  },
+  "l_bottombar": {
+    "message": "Docs bottom bar"
+  },
+  "l_refine": {
+    "message": "\"Refine\" popup button"
+  },
+  "l_menus": {
+    "message": "Gemini entries in menus"
+  },
+  "l_listen": {
+    "message": "\"Listen to this tab\""
+  },
+  "l_sidetools": {
+    "message": "Slides side-rail AI buttons"
+  },
+  "l_drivechip": {
+    "message": "Drive \"Ask Gemini\" chip"
+  },
+  "l_drivemenu": {
+    "message": "Drive right-click entry"
+  },
+  "l_compose": {
+    "message": "\"Help me write\""
+  },
+  "l_gmailsummary": {
+    "message": "Gmail AI summaries"
+  },
+  "l_smartreply": {
+    "message": "Gmail suggested replies"
+  },
+  "l_overview": {
+    "message": "AI Overview"
+  },
+  "l_aimode": {
+    "message": "\"AI Mode\" button and tab"
+  },
+  "l_webonly": {
+    "message": "Web results only"
+  },
+  "l_chatai": {
+    "message": "Chat AI summaries"
+  },
+  "l_meetai": {
+    "message": "Meet Gemini buttons"
+  },
+  "l_calendarai": {
+    "message": "Calendar Gemini buttons"
+  },
+  "l_sidebar": {
+    "message": "Google.com side bar"
+  }
+}

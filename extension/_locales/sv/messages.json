@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Dölj Gemini i Google Workspace"
+  },
+  "extDesc": {
+    "message": "Döljer Gemini och AI-element i Dokument, Kalkylark, Presentationer, Drive, Gmail, Chat, Meet, Kalender och Sök."
+  },
+  "actionTitle": {
+    "message": "Dölj Gemini"
+  },
+  "hideAll": {
+    "message": "Dölj Gemini överallt"
+  },
+  "unsupported": {
+    "message": "Inget att göra på den här fliken. Om det är en Google-sida som stöds, ladda om den en gång."
+  },
+  "pauseOn": {
+    "message": "Pausa på $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Dolda objekt på den här sidan: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Inget döljs på den här sidan."
+  },
+  "mayBroken": {
+    "message": "Kan ha slutat fungera: $P1$. Använd ”Dölj ett element” som tillfällig lösning.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "kontrollera"
+  },
+  "found": {
+    "message": "$P1$ hittades",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Dölj ett element…"
+  },
+  "undo": {
+    "message": "Ångra senaste egna döljning"
+  },
+  "allSettings": {
+    "message": "Alla inställningar"
+  },
+  "lead": {
+    "message": "Markerade objekt döljs. Ändringar sparas automatiskt och gäller öppna flikar utan omladdning."
+  },
+  "customTitle": {
+    "message": "Dina egna döljningar"
+  },
+  "customNone": {
+    "message": "Inga ännu. Öppna tilläggets popup på en Google-sida och välj ”Dölj ett element”."
+  },
+  "remove": {
+    "message": "Ta bort"
+  },
+  "saved": {
+    "message": "Sparat"
+  },
+  "note": {
+    "message": "Om Google byter namn på sidelement kan en regel sluta fungera. Uppdatera tillägget eller rapportera vilket objekt som inte längre döljs."
+  },
+  "pickerTip": {
+    "message": "Klicka på elementet som ska döljas. Tryck på Esc för att avbryta."
+  },
+  "saveFailed": {
+    "message": "Det gick inte att spara regeln. Ta bort några egna regler på inställningssidan och försök igen."
+  },
+  "l_panel": {
+    "message": "Geminis sidopanel"
+  },
+  "l_askbutton": {
+    "message": "Knappen ”Fråga Gemini”"
+  },
+  "l_bottombar": {
+    "message": "Nedre fältet i Dokument"
+  },
+  "l_refine": {
+    "message": "Knappen ”Förfina” i markeringspopupen"
+  },
+  "l_menus": {
+    "message": "Gemini-poster i menyer"
+  },
+  "l_listen": {
+    "message": "”Lyssna på den här fliken”"
+  },
+  "l_sidetools": {
+    "message": "AI-knappar i sidofältet i Presentationer"
+  },
+  "l_drivechip": {
+    "message": "Drive-chipet ”Fråga Gemini”"
+  },
+  "l_drivemenu": {
+    "message": "Gemini-post i Drives högerklicksmeny"
+  },
+  "l_compose": {
+    "message": "”Hjälp mig skriva”"
+  },
+  "l_gmailsummary": {
+    "message": "AI-sammanfattningar i Gmail"
+  },
+  "l_smartreply": {
+    "message": "Föreslagna svar i Gmail"
+  },
+  "l_overview": {
+    "message": "AI-översikt"
+  },
+  "l_aimode": {
+    "message": "Knappen och fliken ”AI-läge”"
+  },
+  "l_webonly": {
+    "message": "Endast webbresultat"
+  },
+  "l_chatai": {
+    "message": "AI-sammanfattningar i Chat"
+  },
+  "l_meetai": {
+    "message": "Gemini-knappar i Meet"
+  },
+  "l_calendarai": {
+    "message": "Gemini-knappar i Kalender"
+  },
+  "l_sidebar": {
+    "message": "Sidofält på google.com"
+  }
+}

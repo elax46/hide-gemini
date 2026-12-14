@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Ẩn Gemini trong Google Workspace"
+  },
+  "extDesc": {
+    "message": "Ẩn Gemini và các thành phần AI trong Tài liệu, Trang tính, Trang trình bày, Drive, Gmail, Chat, Meet, Lịch và Tìm kiếm."
+  },
+  "actionTitle": {
+    "message": "Ẩn Gemini"
+  },
+  "hideAll": {
+    "message": "Ẩn Gemini ở mọi nơi"
+  },
+  "unsupported": {
+    "message": "Không có gì để làm trên tab này. Nếu đây là trang Google được hỗ trợ, hãy tải lại một lần."
+  },
+  "pauseOn": {
+    "message": "Tạm dừng trên $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Số mục đã ẩn trên trang này: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Không có gì bị ẩn trên trang này."
+  },
+  "mayBroken": {
+    "message": "Có thể đã ngừng hoạt động: $P1$. Hãy tạm dùng «Ẩn một phần tử».",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "kiểm tra"
+  },
+  "found": {
+    "message": "Tìm thấy $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Ẩn một phần tử…"
+  },
+  "undo": {
+    "message": "Hoàn tác lần ẩn tùy chỉnh gần nhất"
+  },
+  "allSettings": {
+    "message": "Tất cả cài đặt"
+  },
+  "lead": {
+    "message": "Các mục được chọn sẽ bị ẩn. Thay đổi được lưu tự động và áp dụng cho các tab đang mở mà không cần tải lại."
+  },
+  "customTitle": {
+    "message": "Các mục ẩn tùy chỉnh của bạn"
+  },
+  "customNone": {
+    "message": "Chưa có. Mở cửa sổ bật lên của tiện ích trên một trang Google và chọn «Ẩn một phần tử»."
+  },
+  "remove": {
+    "message": "Xóa"
+  },
+  "saved": {
+    "message": "Đã lưu"
+  },
+  "note": {
+    "message": "Nếu Google đổi tên các phần tử trên trang, một quy tắc có thể ngừng hoạt động. Hãy cập nhật tiện ích hoặc báo cho chúng tôi mục nào không còn bị ẩn."
+  },
+  "pickerTip": {
+    "message": "Nhấp vào phần tử cần ẩn. Nhấn Esc để hủy."
+  },
+  "saveFailed": {
+    "message": "Không thể lưu quy tắc này. Hãy xóa bớt một số quy tắc tùy chỉnh trong trang tùy chọn rồi thử lại."
+  },
+  "l_panel": {
+    "message": "Bảng điều khiển bên Gemini"
+  },
+  "l_askbutton": {
+    "message": "Nút «Hỏi Gemini»"
+  },
+  "l_bottombar": {
+    "message": "Thanh dưới cùng của Tài liệu"
+  },
+  "l_refine": {
+    "message": "Nút «Tinh chỉnh» trong cửa sổ chọn"
+  },
+  "l_menus": {
+    "message": "Mục Gemini trong menu"
+  },
+  "l_listen": {
+    "message": "«Nghe tab này»"
+  },
+  "l_sidetools": {
+    "message": "Nút AI ở thanh bên của Trang trình bày"
+  },
+  "l_drivechip": {
+    "message": "Chip «Hỏi Gemini» của Drive"
+  },
+  "l_drivemenu": {
+    "message": "Mục Gemini trong menu chuột phải của Drive"
+  },
+  "l_compose": {
+    "message": "«Giúp tôi viết»"
+  },
+  "l_gmailsummary": {
+    "message": "Bản tóm tắt AI của Gmail"
+  },
+  "l_smartreply": {
+    "message": "Câu trả lời gợi ý của Gmail"
+  },
+  "l_overview": {
+    "message": "Tổng quan do AI tạo"
+  },
+  "l_aimode": {
+    "message": "Nút và tab «Chế độ AI»"
+  },
+  "l_webonly": {
+    "message": "Chỉ kết quả web"
+  },
+  "l_chatai": {
+    "message": "Bản tóm tắt AI của Chat"
+  },
+  "l_meetai": {
+    "message": "Nút Gemini trong Meet"
+  },
+  "l_calendarai": {
+    "message": "Nút Gemini trong Lịch"
+  },
+  "l_sidebar": {
+    "message": "Thanh bên của google.com"
+  }
+}

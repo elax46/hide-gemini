@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Ukryj Gemini w Google Workspace"
+  },
+  "extDesc": {
+    "message": "Ukrywa Gemini i elementy AI w Dokumentach, Arkuszach, Prezentacjach, Dysku, Gmailu, Chacie, Meet, Kalendarzu i Wyszukiwarce."
+  },
+  "actionTitle": {
+    "message": "Ukryj Gemini"
+  },
+  "hideAll": {
+    "message": "Ukryj Gemini wszędzie"
+  },
+  "unsupported": {
+    "message": "Nic do zrobienia na tej karcie. Jeśli to obsługiwana strona Google, odśwież ją raz."
+  },
+  "pauseOn": {
+    "message": "Wstrzymaj na $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Ukryte elementy na tej stronie: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Na tej stronie nic nie jest ukrywane."
+  },
+  "mayBroken": {
+    "message": "Mogło przestać działać: $P1$. Tymczasowo użyj opcji „Ukryj element”.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "sprawdź"
+  },
+  "found": {
+    "message": "Znaleziono: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Ukryj element…"
+  },
+  "undo": {
+    "message": "Cofnij ostatnie własne ukrycie"
+  },
+  "allSettings": {
+    "message": "Wszystkie ustawienia"
+  },
+  "lead": {
+    "message": "Zaznaczone elementy są ukrywane. Zmiany zapisują się automatycznie i działają na otwartych kartach bez przeładowania."
+  },
+  "customTitle": {
+    "message": "Twoje własne ukrycia"
+  },
+  "customNone": {
+    "message": "Jeszcze brak. Otwórz okienko rozszerzenia na stronie Google i wybierz „Ukryj element”."
+  },
+  "remove": {
+    "message": "Usuń"
+  },
+  "saved": {
+    "message": "Zapisano"
+  },
+  "note": {
+    "message": "Jeśli Google zmieni nazwy elementów strony, reguła może przestać działać. Zaktualizuj rozszerzenie lub zgłoś, który element nie jest już ukrywany."
+  },
+  "pickerTip": {
+    "message": "Kliknij element do ukrycia. Naciśnij Esc, aby anulować."
+  },
+  "saveFailed": {
+    "message": "Nie udało się zapisać tej reguły. Usuń część własnych reguł na stronie opcji i spróbuj ponownie."
+  },
+  "l_panel": {
+    "message": "Panel boczny Gemini"
+  },
+  "l_askbutton": {
+    "message": "Przycisk „Zapytaj Gemini”"
+  },
+  "l_bottombar": {
+    "message": "Dolny pasek w Dokumentach"
+  },
+  "l_refine": {
+    "message": "Przycisk „Dopracuj” w oknie zaznaczenia"
+  },
+  "l_menus": {
+    "message": "Pozycje Gemini w menu"
+  },
+  "l_listen": {
+    "message": "„Posłuchaj tej karty”"
+  },
+  "l_sidetools": {
+    "message": "Przyciski AI na pasku bocznym Prezentacji"
+  },
+  "l_drivechip": {
+    "message": "Chip „Zapytaj Gemini” na Dysku"
+  },
+  "l_drivemenu": {
+    "message": "Pozycja Gemini w menu kontekstowym Dysku"
+  },
+  "l_compose": {
+    "message": "„Pomóż mi pisać”"
+  },
+  "l_gmailsummary": {
+    "message": "Podsumowania AI w Gmailu"
+  },
+  "l_smartreply": {
+    "message": "Sugerowane odpowiedzi w Gmailu"
+  },
+  "l_overview": {
+    "message": "Przegląd AI"
+  },
+  "l_aimode": {
+    "message": "Przycisk i karta „Tryb AI”"
+  },
+  "l_webonly": {
+    "message": "Tylko wyniki z internetu"
+  },
+  "l_chatai": {
+    "message": "Podsumowania AI w Chacie"
+  },
+  "l_meetai": {
+    "message": "Przyciski Gemini w Meet"
+  },
+  "l_calendarai": {
+    "message": "Przyciski Gemini w Kalendarzu"
+  },
+  "l_sidebar": {
+    "message": "Pasek boczny w google.com"
+  }
+}

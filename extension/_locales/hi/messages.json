@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Google Workspace में Gemini छिपाएँ"
+  },
+  "extDesc": {
+    "message": "Docs, Sheets, Slides, Drive, Gmail, Chat, Meet, Calendar और Search में Gemini और AI तत्वों को छिपाता है।"
+  },
+  "actionTitle": {
+    "message": "Gemini छिपाएँ"
+  },
+  "hideAll": {
+    "message": "हर जगह Gemini छिपाएँ"
+  },
+  "unsupported": {
+    "message": "इस टैब पर कुछ करने की ज़रूरत नहीं है। अगर यह समर्थित Google पेज है, तो इसे एक बार रीलोड करें।"
+  },
+  "pauseOn": {
+    "message": "$P1$ पर रोकें",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "इस पेज पर छिपे आइटम: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "इस पेज पर कुछ भी छिपा नहीं है।"
+  },
+  "mayBroken": {
+    "message": "शायद काम करना बंद कर दिया हो: $P1$। अस्थायी उपाय के तौर पर “तत्व छिपाएँ” का उपयोग करें।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "जाँचें"
+  },
+  "found": {
+    "message": "$P1$ मिले",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "तत्व छिपाएँ…"
+  },
+  "undo": {
+    "message": "पिछला कस्टम छिपाव पूर्ववत करें"
+  },
+  "allSettings": {
+    "message": "सभी सेटिंग"
+  },
+  "lead": {
+    "message": "चुने गए आइटम छिपाए जाते हैं। बदलाव अपने-आप सेव होते हैं और खुले टैब पर बिना रीलोड लागू होते हैं।"
+  },
+  "customTitle": {
+    "message": "आपके कस्टम छिपाव"
+  },
+  "customNone": {
+    "message": "अभी कोई नहीं। किसी Google पेज पर टूलबार पॉपअप खोलें और “तत्व छिपाएँ” चुनें।"
+  },
+  "remove": {
+    "message": "हटाएँ"
+  },
+  "saved": {
+    "message": "सेव हो गया"
+  },
+  "note": {
+    "message": "अगर Google पेज के तत्वों के नाम बदल दे, तो कोई नियम काम करना बंद कर सकता है। एक्सटेंशन अपडेट करें या बताएँ कि कौन-सा आइटम अब नहीं छिप रहा।"
+  },
+  "pickerTip": {
+    "message": "जिस तत्व को छिपाना है उस पर क्लिक करें। रद्द करने के लिए Esc दबाएँ।"
+  },
+  "saveFailed": {
+    "message": "यह नियम सेव नहीं हो सका। विकल्प पेज पर कुछ कस्टम नियम हटाएँ और फिर कोशिश करें।"
+  },
+  "l_panel": {
+    "message": "Gemini साइड पैनल"
+  },
+  "l_askbutton": {
+    "message": "“Gemini से पूछें” बटन"
+  },
+  "l_bottombar": {
+    "message": "Docs की निचली बार"
+  },
+  "l_refine": {
+    "message": "चयन पॉपअप में “बेहतर बनाएँ” बटन"
+  },
+  "l_menus": {
+    "message": "मेन्यू में Gemini आइटम"
+  },
+  "l_listen": {
+    "message": "“इस टैब को सुनें”"
+  },
+  "l_sidetools": {
+    "message": "Slides साइडबार में AI बटन"
+  },
+  "l_drivechip": {
+    "message": "Drive का “Gemini से पूछें” चिप"
+  },
+  "l_drivemenu": {
+    "message": "Drive के राइट-क्लिक मेन्यू में Gemini आइटम"
+  },
+  "l_compose": {
+    "message": "“लिखने में मदद करें”"
+  },
+  "l_gmailsummary": {
+    "message": "Gmail AI सारांश"
+  },
+  "l_smartreply": {
+    "message": "Gmail के सुझाए गए जवाब"
+  },
+  "l_overview": {
+    "message": "AI ओवरव्यू"
+  },
+  "l_aimode": {
+    "message": "“AI मोड” बटन और टैब"
+  },
+  "l_webonly": {
+    "message": "सिर्फ़ वेब नतीजे"
+  },
+  "l_chatai": {
+    "message": "Chat AI सारांश"
+  },
+  "l_meetai": {
+    "message": "Meet के Gemini बटन"
+  },
+  "l_calendarai": {
+    "message": "Calendar के Gemini बटन"
+  },
+  "l_sidebar": {
+    "message": "google.com का साइडबार"
+  }
+}

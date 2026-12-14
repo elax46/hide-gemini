@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Скриване на Gemini в Google Workspace"
+  },
+  "extDesc": {
+    "message": "Скрива Gemini и елементите с ИИ в Документи, Таблици, Презентации, Диск, Gmail, Чат, Meet, Календар и Търсене."
+  },
+  "actionTitle": {
+    "message": "Скриване на Gemini"
+  },
+  "hideAll": {
+    "message": "Скриване на Gemini навсякъде"
+  },
+  "unsupported": {
+    "message": "В този раздел няма какво да се прави. Ако е поддържана страница на Google, заредете я отново веднъж."
+  },
+  "pauseOn": {
+    "message": "Пауза в $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Скрити елементи на тази страница: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "На тази страница нищо не се скрива."
+  },
+  "mayBroken": {
+    "message": "Може да е спряло да работи: $P1$. Използвайте временно „Скриване на елемент“.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "проверка"
+  },
+  "found": {
+    "message": "Намерени: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Скриване на елемент…"
+  },
+  "undo": {
+    "message": "Отмяна на последното скриване"
+  },
+  "allSettings": {
+    "message": "Всички настройки"
+  },
+  "lead": {
+    "message": "Отбелязаните елементи се скриват. Промените се запазват автоматично и важат за отворените раздели без презареждане."
+  },
+  "customTitle": {
+    "message": "Вашите скрити елементи"
+  },
+  "customNone": {
+    "message": "Още няма. Отворете изскачащия прозорец на разширението в страница на Google и изберете „Скриване на елемент“."
+  },
+  "remove": {
+    "message": "Премахване"
+  },
+  "saved": {
+    "message": "Запазено"
+  },
+  "note": {
+    "message": "Ако Google преименува елементи на страницата, правило може да спре да работи. Обновете разширението или съобщете кой елемент вече не се скрива."
+  },
+  "pickerTip": {
+    "message": "Щракнете върху елемента за скриване. Натиснете Esc за отказ."
+  },
+  "saveFailed": {
+    "message": "Правилото не може да се запази. Премахнете някои свои правила на страницата с опции и опитайте отново."
+  },
+  "l_panel": {
+    "message": "Страничен панел на Gemini"
+  },
+  "l_askbutton": {
+    "message": "Бутон „Попитайте Gemini“"
+  },
+  "l_bottombar": {
+    "message": "Долна лента в Документи"
+  },
+  "l_refine": {
+    "message": "Бутон „Подобряване“ в изскачащия прозорец"
+  },
+  "l_menus": {
+    "message": "Елементи на Gemini в менютата"
+  },
+  "l_listen": {
+    "message": "„Слушане на този раздел“"
+  },
+  "l_sidetools": {
+    "message": "Бутони с ИИ в страничната лента на Презентации"
+  },
+  "l_drivechip": {
+    "message": "Чип „Попитайте Gemini“ в Диск"
+  },
+  "l_drivemenu": {
+    "message": "Елемент на Gemini в контекстното меню на Диск"
+  },
+  "l_compose": {
+    "message": "„Помогни ми да пиша“"
+  },
+  "l_gmailsummary": {
+    "message": "Обобщения с ИИ в Gmail"
+  },
+  "l_smartreply": {
+    "message": "Предложени отговори в Gmail"
+  },
+  "l_overview": {
+    "message": "Общ преглед от ИИ"
+  },
+  "l_aimode": {
+    "message": "Бутон и раздел „Режим ИИ“"
+  },
+  "l_webonly": {
+    "message": "Само уеб резултати"
+  },
+  "l_chatai": {
+    "message": "Обобщения с ИИ в Чат"
+  },
+  "l_meetai": {
+    "message": "Бутони на Gemini в Meet"
+  },
+  "l_calendarai": {
+    "message": "Бутони на Gemini в Календар"
+  },
+  "l_sidebar": {
+    "message": "Странична лента в google.com"
+  }
+}

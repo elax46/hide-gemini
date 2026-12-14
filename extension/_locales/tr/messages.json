@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Google Workspace'te Gemini'yi gizle"
+  },
+  "extDesc": {
+    "message": "Dokümanlar, E-Tablolar, Slaytlar, Drive, Gmail, Chat, Meet, Takvim ve Arama'daki Gemini ve yapay zeka öğelerini gizler."
+  },
+  "actionTitle": {
+    "message": "Gemini'yi gizle"
+  },
+  "hideAll": {
+    "message": "Gemini'yi her yerde gizle"
+  },
+  "unsupported": {
+    "message": "Bu sekmede yapılacak bir şey yok. Desteklenen bir Google sayfasıysa bir kez yenileyin."
+  },
+  "pauseOn": {
+    "message": "$P1$ sitesinde duraklat",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Bu sayfada gizlenen öğe sayısı: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Bu sayfada hiçbir şey gizlenmiyor."
+  },
+  "mayBroken": {
+    "message": "Çalışmayı bırakmış olabilir: $P1$. Geçici çözüm olarak «Öğe gizle» seçeneğini kullanın.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "kontrol et"
+  },
+  "found": {
+    "message": "$P1$ bulundu",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Öğe gizle…"
+  },
+  "undo": {
+    "message": "Son özel gizlemeyi geri al"
+  },
+  "allSettings": {
+    "message": "Tüm ayarlar"
+  },
+  "lead": {
+    "message": "İşaretli öğeler gizlenir. Değişiklikler otomatik kaydedilir ve açık sekmelere yeniden yüklemeden uygulanır."
+  },
+  "customTitle": {
+    "message": "Özel gizlemeleriniz"
+  },
+  "customNone": {
+    "message": "Henüz yok. Bir Google sayfasında uzantı açılır penceresini açıp «Öğe gizle»yi seçin."
+  },
+  "remove": {
+    "message": "Kaldır"
+  },
+  "saved": {
+    "message": "Kaydedildi"
+  },
+  "note": {
+    "message": "Google sayfa öğelerini yeniden adlandırırsa bir kural çalışmayı bırakabilir. Uzantıyı güncelleyin veya hangi öğenin artık gizlenmediğini bildirin."
+  },
+  "pickerTip": {
+    "message": "Gizlemek istediğiniz öğeye tıklayın. İptal için Esc'ye basın."
+  },
+  "saveFailed": {
+    "message": "Bu kural kaydedilemedi. Seçenekler sayfasında bazı özel kuralları kaldırıp tekrar deneyin."
+  },
+  "l_panel": {
+    "message": "Gemini yan paneli"
+  },
+  "l_askbutton": {
+    "message": "«Gemini'ye sor» düğmesi"
+  },
+  "l_bottombar": {
+    "message": "Dokümanlar alt çubuğu"
+  },
+  "l_refine": {
+    "message": "Seçim açılır penceresindeki «Geliştir» düğmesi"
+  },
+  "l_menus": {
+    "message": "Menülerdeki Gemini öğeleri"
+  },
+  "l_listen": {
+    "message": "«Bu sekmeyi dinle»"
+  },
+  "l_sidetools": {
+    "message": "Slaytlar yan çubuğundaki yapay zeka düğmeleri"
+  },
+  "l_drivechip": {
+    "message": "Drive «Gemini'ye sor» çipi"
+  },
+  "l_drivemenu": {
+    "message": "Drive sağ tık menüsündeki Gemini öğesi"
+  },
+  "l_compose": {
+    "message": "«Yazmama yardım et»"
+  },
+  "l_gmailsummary": {
+    "message": "Gmail yapay zeka özetleri"
+  },
+  "l_smartreply": {
+    "message": "Gmail önerilen yanıtlar"
+  },
+  "l_overview": {
+    "message": "Yapay zeka özeti"
+  },
+  "l_aimode": {
+    "message": "«Yapay Zeka Modu» düğmesi ve sekmesi"
+  },
+  "l_webonly": {
+    "message": "Yalnızca web sonuçları"
+  },
+  "l_chatai": {
+    "message": "Chat yapay zeka özetleri"
+  },
+  "l_meetai": {
+    "message": "Meet Gemini düğmeleri"
+  },
+  "l_calendarai": {
+    "message": "Takvim Gemini düğmeleri"
+  },
+  "l_sidebar": {
+    "message": "google.com kenar çubuğu"
+  }
+}

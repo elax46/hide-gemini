@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "在 Google Workspace 中隱藏 Gemini"
+  },
+  "extDesc": {
+    "message": "在文件、試算表、簡報、雲端硬碟、Gmail、Chat、Meet、日曆和搜尋中隱藏 Gemini 與 AI 元素。"
+  },
+  "actionTitle": {
+    "message": "隱藏 Gemini"
+  },
+  "hideAll": {
+    "message": "在所有位置隱藏 Gemini"
+  },
+  "unsupported": {
+    "message": "這個分頁無需操作。如果這是支援的 Google 頁面，請重新整理一次。"
+  },
+  "pauseOn": {
+    "message": "在 $P1$ 上暫停",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "此頁面已隱藏的項目：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "此頁面沒有隱藏任何內容。"
+  },
+  "mayBroken": {
+    "message": "可能已失效：$P1$。請暫時使用「隱藏元素」。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "請檢查"
+  },
+  "found": {
+    "message": "找到 $P1$ 個",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "隱藏元素…"
+  },
+  "undo": {
+    "message": "復原上一次自訂隱藏"
+  },
+  "allSettings": {
+    "message": "所有設定"
+  },
+  "lead": {
+    "message": "勾選的項目會被隱藏。變更會自動儲存，並且不必重新整理就會套用到已開啟的分頁。"
+  },
+  "customTitle": {
+    "message": "你的自訂隱藏"
+  },
+  "customNone": {
+    "message": "目前沒有。在 Google 頁面上開啟工具列彈出視窗，然後選擇「隱藏元素」。"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "saved": {
+    "message": "已儲存"
+  },
+  "note": {
+    "message": "如果 Google 重新命名頁面元素，規則可能會失效。請更新擴充功能，或回報哪個項目不再被隱藏。"
+  },
+  "pickerTip": {
+    "message": "點選要隱藏的元素。按 Esc 取消。"
+  },
+  "saveFailed": {
+    "message": "無法儲存此規則。請在選項頁面刪除一些自訂規則後再試一次。"
+  },
+  "l_panel": {
+    "message": "Gemini 側邊欄"
+  },
+  "l_askbutton": {
+    "message": "「詢問 Gemini」按鈕"
+  },
+  "l_bottombar": {
+    "message": "文件底部列"
+  },
+  "l_refine": {
+    "message": "選取彈出視窗中的「調整」按鈕"
+  },
+  "l_menus": {
+    "message": "選單中的 Gemini 項目"
+  },
+  "l_listen": {
+    "message": "「聆聽這個分頁」"
+  },
+  "l_sidetools": {
+    "message": "簡報側邊欄的 AI 按鈕"
+  },
+  "l_drivechip": {
+    "message": "雲端硬碟「詢問 Gemini」標籤"
+  },
+  "l_drivemenu": {
+    "message": "雲端硬碟右鍵選單中的 Gemini 項目"
+  },
+  "l_compose": {
+    "message": "「幫我寫」"
+  },
+  "l_gmailsummary": {
+    "message": "Gmail AI 摘要"
+  },
+  "l_smartreply": {
+    "message": "Gmail 建議回覆"
+  },
+  "l_overview": {
+    "message": "AI 總覽"
+  },
+  "l_aimode": {
+    "message": "「AI 模式」按鈕和分頁"
+  },
+  "l_webonly": {
+    "message": "僅顯示網頁結果"
+  },
+  "l_chatai": {
+    "message": "Chat AI 摘要"
+  },
+  "l_meetai": {
+    "message": "Meet 中的 Gemini 按鈕"
+  },
+  "l_calendarai": {
+    "message": "日曆中的 Gemini 按鈕"
+  },
+  "l_sidebar": {
+    "message": "google.com 側邊欄"
+  }
+}

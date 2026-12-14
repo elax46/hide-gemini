@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Ascunde Gemini în Google Workspace"
+  },
+  "extDesc": {
+    "message": "Ascunde Gemini și elementele de IA din Documente, Foi de calcul, Prezentări, Drive, Gmail, Chat, Meet, Calendar și Căutare."
+  },
+  "actionTitle": {
+    "message": "Ascunde Gemini"
+  },
+  "hideAll": {
+    "message": "Ascunde Gemini peste tot"
+  },
+  "unsupported": {
+    "message": "Nu e nimic de făcut în această filă. Dacă este o pagină Google acceptată, reîncarc-o o dată."
+  },
+  "pauseOn": {
+    "message": "Pune pe pauză pe $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Elemente ascunse pe această pagină: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Nu se ascunde nimic pe această pagină."
+  },
+  "mayBroken": {
+    "message": "Poate că a încetat să funcționeze: $P1$. Folosește «Ascunde un element» ca soluție temporară.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "verifică"
+  },
+  "found": {
+    "message": "$P1$ găsite",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Ascunde un element…"
+  },
+  "undo": {
+    "message": "Anulează ultima ascundere personalizată"
+  },
+  "allSettings": {
+    "message": "Toate setările"
+  },
+  "lead": {
+    "message": "Elementele bifate sunt ascunse. Modificările se salvează automat și se aplică filelor deschise fără reîncărcare."
+  },
+  "customTitle": {
+    "message": "Ascunderile tale personalizate"
+  },
+  "customNone": {
+    "message": "Încă niciuna. Deschide fereastra extensiei pe o pagină Google și alege «Ascunde un element»."
+  },
+  "remove": {
+    "message": "Elimină"
+  },
+  "saved": {
+    "message": "Salvat"
+  },
+  "note": {
+    "message": "Dacă Google redenumește elementele paginii, o regulă poate înceta să funcționeze. Actualizează extensia sau raportează ce element nu mai este ascuns."
+  },
+  "pickerTip": {
+    "message": "Fă clic pe elementul de ascuns. Apasă Esc pentru a anula."
+  },
+  "saveFailed": {
+    "message": "Regula nu a putut fi salvată. Elimină câteva reguli personalizate din pagina de opțiuni și încearcă din nou."
+  },
+  "l_panel": {
+    "message": "Panoul lateral Gemini"
+  },
+  "l_askbutton": {
+    "message": "Butonul «Întreabă Gemini»"
+  },
+  "l_bottombar": {
+    "message": "Bara de jos din Documente"
+  },
+  "l_refine": {
+    "message": "Butonul «Perfecționează» din fereastra de selecție"
+  },
+  "l_menus": {
+    "message": "Intrările Gemini din meniuri"
+  },
+  "l_listen": {
+    "message": "«Ascultă această filă»"
+  },
+  "l_sidetools": {
+    "message": "Butoanele de IA din bara laterală Prezentări"
+  },
+  "l_drivechip": {
+    "message": "Chipul «Întreabă Gemini» din Drive"
+  },
+  "l_drivemenu": {
+    "message": "Intrarea Gemini din meniul clic dreapta din Drive"
+  },
+  "l_compose": {
+    "message": "«Ajută-mă să scriu»"
+  },
+  "l_gmailsummary": {
+    "message": "Rezumatele IA din Gmail"
+  },
+  "l_smartreply": {
+    "message": "Răspunsurile sugerate din Gmail"
+  },
+  "l_overview": {
+    "message": "Prezentare generală IA"
+  },
+  "l_aimode": {
+    "message": "Butonul și fila «Mod IA»"
+  },
+  "l_webonly": {
+    "message": "Doar rezultate web"
+  },
+  "l_chatai": {
+    "message": "Rezumatele IA din Chat"
+  },
+  "l_meetai": {
+    "message": "Butoanele Gemini din Meet"
+  },
+  "l_calendarai": {
+    "message": "Butoanele Gemini din Calendar"
+  },
+  "l_sidebar": {
+    "message": "Bara laterală de pe google.com"
+  }
+}

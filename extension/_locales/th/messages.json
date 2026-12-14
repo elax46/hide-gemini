@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "ซ่อน Gemini ใน Google Workspace"
+  },
+  "extDesc": {
+    "message": "ซ่อน Gemini และองค์ประกอบ AI ใน เอกสาร ชีต สไลด์ ไดรฟ์ Gmail Chat Meet ปฏิทิน และการค้นหา"
+  },
+  "actionTitle": {
+    "message": "ซ่อน Gemini"
+  },
+  "hideAll": {
+    "message": "ซ่อน Gemini ทุกที่"
+  },
+  "unsupported": {
+    "message": "ไม่มีอะไรต้องทำในแท็บนี้ หากเป็นหน้า Google ที่รองรับ ให้โหลดซ้ำหนึ่งครั้ง"
+  },
+  "pauseOn": {
+    "message": "หยุดชั่วคราวบน $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "รายการที่ซ่อนในหน้านี้: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "ไม่มีรายการใดถูกซ่อนในหน้านี้"
+  },
+  "mayBroken": {
+    "message": "อาจหยุดทำงาน: $P1$ ลองใช้ “ซ่อนองค์ประกอบ” เป็นทางออกชั่วคราว",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "ตรวจสอบ"
+  },
+  "found": {
+    "message": "พบ $P1$ รายการ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "ซ่อนองค์ประกอบ…"
+  },
+  "undo": {
+    "message": "ยกเลิกการซ่อนแบบกำหนดเองล่าสุด"
+  },
+  "allSettings": {
+    "message": "การตั้งค่าทั้งหมด"
+  },
+  "lead": {
+    "message": "รายการที่ติ๊กไว้จะถูกซ่อน การเปลี่ยนแปลงจะบันทึกอัตโนมัติและมีผลกับแท็บที่เปิดอยู่โดยไม่ต้องโหลดซ้ำ"
+  },
+  "customTitle": {
+    "message": "รายการที่คุณซ่อนเอง"
+  },
+  "customNone": {
+    "message": "ยังไม่มี เปิดป๊อปอัปของส่วนขยายในหน้า Google แล้วเลือก “ซ่อนองค์ประกอบ”"
+  },
+  "remove": {
+    "message": "ลบ"
+  },
+  "saved": {
+    "message": "บันทึกแล้ว"
+  },
+  "note": {
+    "message": "หาก Google เปลี่ยนชื่อองค์ประกอบในหน้า กฎอาจหยุดทำงาน โปรดอัปเดตส่วนขยายหรือแจ้งว่ารายการใดไม่ถูกซ่อนอีกต่อไป"
+  },
+  "pickerTip": {
+    "message": "คลิกองค์ประกอบที่ต้องการซ่อน กด Esc เพื่อยกเลิก"
+  },
+  "saveFailed": {
+    "message": "บันทึกกฎนี้ไม่ได้ ลองลบกฎที่กำหนดเองบางข้อในหน้าตัวเลือกแล้วลองอีกครั้ง"
+  },
+  "l_panel": {
+    "message": "แผงด้านข้างของ Gemini"
+  },
+  "l_askbutton": {
+    "message": "ปุ่ม “ถาม Gemini”"
+  },
+  "l_bottombar": {
+    "message": "แถบด้านล่างของเอกสาร"
+  },
+  "l_refine": {
+    "message": "ปุ่ม “ปรับปรุง” ในป๊อปอัปการเลือก"
+  },
+  "l_menus": {
+    "message": "รายการ Gemini ในเมนู"
+  },
+  "l_listen": {
+    "message": "“ฟังแท็บนี้”"
+  },
+  "l_sidetools": {
+    "message": "ปุ่ม AI ในแถบด้านข้างของสไลด์"
+  },
+  "l_drivechip": {
+    "message": "ชิป “ถาม Gemini” ของไดรฟ์"
+  },
+  "l_drivemenu": {
+    "message": "รายการ Gemini ในเมนูคลิกขวาของไดรฟ์"
+  },
+  "l_compose": {
+    "message": "“ช่วยฉันเขียน”"
+  },
+  "l_gmailsummary": {
+    "message": "สรุปด้วย AI ของ Gmail"
+  },
+  "l_smartreply": {
+    "message": "คำตอบที่แนะนำของ Gmail"
+  },
+  "l_overview": {
+    "message": "ภาพรวมจาก AI"
+  },
+  "l_aimode": {
+    "message": "ปุ่มและแท็บ “โหมด AI”"
+  },
+  "l_webonly": {
+    "message": "เฉพาะผลลัพธ์จากเว็บ"
+  },
+  "l_chatai": {
+    "message": "สรุปด้วย AI ของ Chat"
+  },
+  "l_meetai": {
+    "message": "ปุ่ม Gemini ใน Meet"
+  },
+  "l_calendarai": {
+    "message": "ปุ่ม Gemini ในปฏิทิน"
+  },
+  "l_sidebar": {
+    "message": "แถบด้านข้างของ google.com"
+  }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="actionTitle">Hide Gemini</title>
+  <link rel="stylesheet" href="../options/options.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <label class="switch"><input type="checkbox" id="enabled"><span class="name" data-i18n="hideAll"></span></label>
+
+    <p id="unsupported" class="note" data-i18n="unsupported" hidden></p>
+
+    <div id="page" hidden>
+      <label class="switch"><input type="checkbox" id="paused"><span class="name" id="pause-label"></span></label>
+      <p id="summary" class="note"></p>
+      <p id="warning" class="warning" hidden></p>
+      <section class="group" id="features"></section>
+      <button type="button" id="pick" data-i18n="pick"></button>
+      <button type="button" id="undo" data-i18n="undo" hidden></button>
+    </div>
+
+    <p><a href="#" id="options" data-i18n="allSettings"></a></p>
+  </main>
+  <script src="../js/defaults.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

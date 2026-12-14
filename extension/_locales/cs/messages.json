@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Skrýt Gemini v Google Workspace"
+  },
+  "extDesc": {
+    "message": "Skrývá Gemini a prvky AI v Dokumentech, Tabulkách, Prezentacích, Disku, Gmailu, Chatu, Meetu, Kalendáři a Vyhledávání."
+  },
+  "actionTitle": {
+    "message": "Skrýt Gemini"
+  },
+  "hideAll": {
+    "message": "Skrýt Gemini všude"
+  },
+  "unsupported": {
+    "message": "Na této kartě není co dělat. Pokud jde o podporovanou stránku Google, jednou ji znovu načtěte."
+  },
+  "pauseOn": {
+    "message": "Pozastavit na $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Skryté položky na této stránce: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Na této stránce se nic neskrývá."
+  },
+  "mayBroken": {
+    "message": "Možná přestalo fungovat: $P1$. Dočasně použijte „Skrýt prvek“.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "zkontrolovat"
+  },
+  "found": {
+    "message": "Nalezeno: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Skrýt prvek…"
+  },
+  "undo": {
+    "message": "Vrátit poslední vlastní skrytí"
+  },
+  "allSettings": {
+    "message": "Všechna nastavení"
+  },
+  "lead": {
+    "message": "Zaškrtnuté položky se skryjí. Změny se ukládají automaticky a platí pro otevřené karty bez opětovného načtení."
+  },
+  "customTitle": {
+    "message": "Vaše vlastní skrytí"
+  },
+  "customNone": {
+    "message": "Zatím žádná. Na stránce Google otevřete vyskakovací okno rozšíření a vyberte „Skrýt prvek“."
+  },
+  "remove": {
+    "message": "Odebrat"
+  },
+  "saved": {
+    "message": "Uloženo"
+  },
+  "note": {
+    "message": "Pokud Google přejmenuje prvky stránky, pravidlo může přestat fungovat. Aktualizujte rozšíření nebo nahlaste, která položka se už neskrývá."
+  },
+  "pickerTip": {
+    "message": "Klikněte na prvek, který chcete skrýt. Zrušíte stisknutím Esc."
+  },
+  "saveFailed": {
+    "message": "Pravidlo se nepodařilo uložit. Odeberte některá vlastní pravidla na stránce možností a zkuste to znovu."
+  },
+  "l_panel": {
+    "message": "Boční panel Gemini"
+  },
+  "l_askbutton": {
+    "message": "Tlačítko „Zeptat se Gemini“"
+  },
+  "l_bottombar": {
+    "message": "Spodní lišta v Dokumentech"
+  },
+  "l_refine": {
+    "message": "Tlačítko „Vylepšit“ ve vyskakovacím okně výběru"
+  },
+  "l_menus": {
+    "message": "Položky Gemini v nabídkách"
+  },
+  "l_listen": {
+    "message": "„Poslechnout tuto kartu“"
+  },
+  "l_sidetools": {
+    "message": "Tlačítka AI v bočním panelu Prezentací"
+  },
+  "l_drivechip": {
+    "message": "Čip „Zeptat se Gemini“ na Disku"
+  },
+  "l_drivemenu": {
+    "message": "Položka Gemini v kontextové nabídce Disku"
+  },
+  "l_compose": {
+    "message": "„Pomoz mi psát“"
+  },
+  "l_gmailsummary": {
+    "message": "Shrnutí AI v Gmailu"
+  },
+  "l_smartreply": {
+    "message": "Navrhované odpovědi v Gmailu"
+  },
+  "l_overview": {
+    "message": "Přehled od AI"
+  },
+  "l_aimode": {
+    "message": "Tlačítko a karta „Režim AI“"
+  },
+  "l_webonly": {
+    "message": "Pouze webové výsledky"
+  },
+  "l_chatai": {
+    "message": "Shrnutí AI v Chatu"
+  },
+  "l_meetai": {
+    "message": "Tlačítka Gemini v Meetu"
+  },
+  "l_calendarai": {
+    "message": "Tlačítka Gemini v Kalendáři"
+  },
+  "l_sidebar": {
+    "message": "Boční panel na google.com"
+  }
+}

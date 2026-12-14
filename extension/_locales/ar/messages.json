@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "إخفاء Gemini في Google Workspace"
+  },
+  "extDesc": {
+    "message": "يخفي Gemini وعناصر الذكاء الاصطناعي في مستندات Google وجداول البيانات والعروض التقديمية وDrive وGmail وChat وMeet والتقويم والبحث."
+  },
+  "actionTitle": {
+    "message": "إخفاء Gemini"
+  },
+  "hideAll": {
+    "message": "إخفاء Gemini في كل مكان"
+  },
+  "unsupported": {
+    "message": "لا شيء لفعله في هذا التبويب. إذا كانت صفحة Google مدعومة، فأعد تحميلها مرة واحدة."
+  },
+  "pauseOn": {
+    "message": "إيقاف مؤقت على $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "العناصر المخفية في هذه الصفحة: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "لا يتم إخفاء أي شيء في هذه الصفحة."
+  },
+  "mayBroken": {
+    "message": "ربما توقف عن العمل: $P1$. استخدم «إخفاء عنصر» كحل مؤقت.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "تحقق"
+  },
+  "found": {
+    "message": "تم العثور على $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "إخفاء عنصر…"
+  },
+  "undo": {
+    "message": "التراجع عن آخر إخفاء مخصص"
+  },
+  "allSettings": {
+    "message": "كل الإعدادات"
+  },
+  "lead": {
+    "message": "تُخفى العناصر المحددة. تُحفظ التغييرات تلقائيًا وتُطبَّق على التبويبات المفتوحة دون إعادة تحميل."
+  },
+  "customTitle": {
+    "message": "عمليات الإخفاء المخصصة"
+  },
+  "customNone": {
+    "message": "لا شيء بعد. افتح نافذة الإضافة في صفحة Google واختر «إخفاء عنصر»."
+  },
+  "remove": {
+    "message": "إزالة"
+  },
+  "saved": {
+    "message": "تم الحفظ"
+  },
+  "note": {
+    "message": "إذا غيّرت Google أسماء عناصر الصفحة فقد تتوقف قاعدة عن العمل. حدّث الإضافة أو أبلغ عن العنصر الذي لم يعد يُخفى."
+  },
+  "pickerTip": {
+    "message": "انقر على العنصر المراد إخفاؤه. اضغط Esc للإلغاء."
+  },
+  "saveFailed": {
+    "message": "تعذّر حفظ هذه القاعدة. احذف بعض القواعد المخصصة من صفحة الخيارات وحاول مجددًا."
+  },
+  "l_panel": {
+    "message": "اللوحة الجانبية لـ Gemini"
+  },
+  "l_askbutton": {
+    "message": "زر «اسأل Gemini»"
+  },
+  "l_bottombar": {
+    "message": "الشريط السفلي في المستندات"
+  },
+  "l_refine": {
+    "message": "زر «تحسين» في نافذة التحديد"
+  },
+  "l_menus": {
+    "message": "عناصر Gemini في القوائم"
+  },
+  "l_listen": {
+    "message": "«الاستماع إلى علامة التبويب هذه»"
+  },
+  "l_sidetools": {
+    "message": "أزرار الذكاء الاصطناعي في الشريط الجانبي للعروض التقديمية"
+  },
+  "l_drivechip": {
+    "message": "شريحة «اسأل Gemini» في Drive"
+  },
+  "l_drivemenu": {
+    "message": "عنصر Gemini في قائمة النقر بزر الماوس الأيمن في Drive"
+  },
+  "l_compose": {
+    "message": "«ساعدني في الكتابة»"
+  },
+  "l_gmailsummary": {
+    "message": "ملخصات الذكاء الاصطناعي في Gmail"
+  },
+  "l_smartreply": {
+    "message": "الردود المقترحة في Gmail"
+  },
+  "l_overview": {
+    "message": "نظرة عامة بالذكاء الاصطناعي"
+  },
+  "l_aimode": {
+    "message": "زر وعلامة تبويب «وضع الذكاء الاصطناعي»"
+  },
+  "l_webonly": {
+    "message": "نتائج الويب فقط"
+  },
+  "l_chatai": {
+    "message": "ملخصات الذكاء الاصطناعي في Chat"
+  },
+  "l_meetai": {
+    "message": "أزرار Gemini في Meet"
+  },
+  "l_calendarai": {
+    "message": "أزرار Gemini في التقويم"
+  },
+  "l_sidebar": {
+    "message": "الشريط الجانبي في google.com"
+  }
+}

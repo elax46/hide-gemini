@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Amaga Gemini a Google Workspace"
+  },
+  "extDesc": {
+    "message": "Amaga Gemini i els elements d'IA a Documents, Fulls de càlcul, Presentacions, Drive, Gmail, Chat, Meet, Calendar i Cerca."
+  },
+  "actionTitle": {
+    "message": "Amaga Gemini"
+  },
+  "hideAll": {
+    "message": "Amaga Gemini a tot arreu"
+  },
+  "unsupported": {
+    "message": "No hi ha res a fer en aquesta pestanya. Si és una pàgina de Google compatible, torna-la a carregar una vegada."
+  },
+  "pauseOn": {
+    "message": "Posa en pausa a $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Elements amagats en aquesta pàgina: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "No s'està amagant res en aquesta pàgina."
+  },
+  "mayBroken": {
+    "message": "Pot haver deixat de funcionar: $P1$. Fes servir «Amaga un element» com a solució provisional.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "revisa"
+  },
+  "found": {
+    "message": "$P1$ trobats",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Amaga un element…"
+  },
+  "undo": {
+    "message": "Desfés l'últim amagat personalitzat"
+  },
+  "allSettings": {
+    "message": "Tots els paràmetres"
+  },
+  "lead": {
+    "message": "Els elements marcats s'amaguen. Els canvis es desen automàticament i s'apliquen a les pestanyes obertes sense tornar a carregar."
+  },
+  "customTitle": {
+    "message": "Els teus amagats personalitzats"
+  },
+  "customNone": {
+    "message": "Cap encara. Obre la finestra emergent de l'extensió en una pàgina de Google i tria «Amaga un element»."
+  },
+  "remove": {
+    "message": "Elimina"
+  },
+  "saved": {
+    "message": "Desat"
+  },
+  "note": {
+    "message": "Si Google canvia el nom dels elements de la pàgina, una regla pot deixar de funcionar. Actualitza l'extensió o informa de quin element ja no s'amaga."
+  },
+  "pickerTip": {
+    "message": "Fes clic a l'element que vols amagar. Prem Esc per cancel·lar."
+  },
+  "saveFailed": {
+    "message": "No s'ha pogut desar aquesta regla. Elimina algunes regles personalitzades a la pàgina d'opcions i torna-ho a provar."
+  },
+  "l_panel": {
+    "message": "Tauler lateral de Gemini"
+  },
+  "l_askbutton": {
+    "message": "Botó «Pregunta a Gemini»"
+  },
+  "l_bottombar": {
+    "message": "Barra inferior de Documents"
+  },
+  "l_refine": {
+    "message": "Botó «Perfecciona» de la finestra de selecció"
+  },
+  "l_menus": {
+    "message": "Entrades de Gemini als menús"
+  },
+  "l_listen": {
+    "message": "«Escolta aquesta pestanya»"
+  },
+  "l_sidetools": {
+    "message": "Botons d'IA a la barra lateral de Presentacions"
+  },
+  "l_drivechip": {
+    "message": "Xip «Pregunta a Gemini» de Drive"
+  },
+  "l_drivemenu": {
+    "message": "Entrada de Gemini al menú contextual de Drive"
+  },
+  "l_compose": {
+    "message": "«Ajuda'm a escriure»"
+  },
+  "l_gmailsummary": {
+    "message": "Resums d'IA de Gmail"
+  },
+  "l_smartreply": {
+    "message": "Respostes suggerides de Gmail"
+  },
+  "l_overview": {
+    "message": "Visió general d'IA"
+  },
+  "l_aimode": {
+    "message": "Botó i pestanya «Mode IA»"
+  },
+  "l_webonly": {
+    "message": "Només resultats web"
+  },
+  "l_chatai": {
+    "message": "Resums d'IA de Chat"
+  },
+  "l_meetai": {
+    "message": "Botons de Gemini a Meet"
+  },
+  "l_calendarai": {
+    "message": "Botons de Gemini a Calendar"
+  },
+  "l_sidebar": {
+    "message": "Barra lateral de google.com"
+  }
+}

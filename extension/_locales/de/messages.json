@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Gemini in Google Workspace ausblenden"
+  },
+  "extDesc": {
+    "message": "Blendet Gemini und KI-Elemente in Docs, Tabellen, Präsentationen, Drive, Gmail, Chat, Meet, Kalender und der Suche aus."
+  },
+  "actionTitle": {
+    "message": "Gemini ausblenden"
+  },
+  "hideAll": {
+    "message": "Gemini überall ausblenden"
+  },
+  "unsupported": {
+    "message": "Auf diesem Tab gibt es nichts zu tun. Falls es eine unterstützte Google-Seite ist, lade sie einmal neu."
+  },
+  "pauseOn": {
+    "message": "Auf $P1$ pausieren",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Ausgeblendete Elemente auf dieser Seite: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Auf dieser Seite wird nichts ausgeblendet."
+  },
+  "mayBroken": {
+    "message": "Funktioniert möglicherweise nicht mehr: $P1$. Nutze vorübergehend „Element ausblenden“.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "prüfen"
+  },
+  "found": {
+    "message": "$P1$ gefunden",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Element ausblenden …"
+  },
+  "undo": {
+    "message": "Letztes eigenes Ausblenden rückgängig machen"
+  },
+  "allSettings": {
+    "message": "Alle Einstellungen"
+  },
+  "lead": {
+    "message": "Markierte Elemente werden ausgeblendet. Änderungen werden automatisch gespeichert und gelten ohne Neuladen für geöffnete Tabs."
+  },
+  "customTitle": {
+    "message": "Deine eigenen Ausblendungen"
+  },
+  "customNone": {
+    "message": "Noch keine. Öffne das Symbol der Erweiterung auf einer Google-Seite und wähle „Element ausblenden“."
+  },
+  "remove": {
+    "message": "Entfernen"
+  },
+  "saved": {
+    "message": "Gespeichert"
+  },
+  "note": {
+    "message": "Wenn Google Seitenelemente umbenennt, kann eine Regel nicht mehr greifen. Aktualisiere die Erweiterung oder melde, welches Element nicht mehr ausgeblendet wird."
+  },
+  "pickerTip": {
+    "message": "Klicke auf das Element, das ausgeblendet werden soll. Mit Esc abbrechen."
+  },
+  "saveFailed": {
+    "message": "Die Regel konnte nicht gespeichert werden. Entferne in den Optionen einige eigene Regeln und versuche es erneut."
+  },
+  "l_panel": {
+    "message": "Gemini-Seitenleiste"
+  },
+  "l_askbutton": {
+    "message": "Schaltfläche „Gemini fragen“"
+  },
+  "l_bottombar": {
+    "message": "Untere Leiste in Docs"
+  },
+  "l_refine": {
+    "message": "Schaltfläche „Verfeinern“ im Auswahl-Popup"
+  },
+  "l_menus": {
+    "message": "Gemini-Einträge in Menüs"
+  },
+  "l_listen": {
+    "message": "„Diesen Tab anhören“"
+  },
+  "l_sidetools": {
+    "message": "KI-Schaltflächen in der Slides-Seitenleiste"
+  },
+  "l_drivechip": {
+    "message": "Drive-Chip „Gemini fragen“"
+  },
+  "l_drivemenu": {
+    "message": "Gemini im Drive-Kontextmenü"
+  },
+  "l_compose": {
+    "message": "„Hilf mir beim Schreiben“"
+  },
+  "l_gmailsummary": {
+    "message": "KI-Zusammenfassungen in Gmail"
+  },
+  "l_smartreply": {
+    "message": "Antwortvorschläge in Gmail"
+  },
+  "l_overview": {
+    "message": "KI-Übersicht"
+  },
+  "l_aimode": {
+    "message": "Schaltfläche und Tab „KI-Modus“"
+  },
+  "l_webonly": {
+    "message": "Nur Webergebnisse"
+  },
+  "l_chatai": {
+    "message": "KI-Zusammenfassungen in Chat"
+  },
+  "l_meetai": {
+    "message": "Gemini-Schaltflächen in Meet"
+  },
+  "l_calendarai": {
+    "message": "Gemini-Schaltflächen im Kalender"
+  },
+  "l_sidebar": {
+    "message": "Seitenleiste auf google.com"
+  }
+}

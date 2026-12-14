@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Piilota Gemini Google Workspacessa"
+  },
+  "extDesc": {
+    "message": "Piilottaa Geminin ja tekoälyelementit Dokumenteissa, Sheetsissä, Slidesissa, Drivessa, Gmailissa, Chatissa, Meetissä, Kalenterissa ja Haussa."
+  },
+  "actionTitle": {
+    "message": "Piilota Gemini"
+  },
+  "hideAll": {
+    "message": "Piilota Gemini kaikkialta"
+  },
+  "unsupported": {
+    "message": "Tässä välilehdessä ei ole tehtävää. Jos tämä on tuettu Google-sivu, lataa se kerran uudelleen."
+  },
+  "pauseOn": {
+    "message": "Keskeytä sivustolla $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Piilotetut kohteet tällä sivulla: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Tällä sivulla ei piiloteta mitään."
+  },
+  "mayBroken": {
+    "message": "On saattanut lakata toimimasta: $P1$. Käytä väliaikaisesti toimintoa ”Piilota elementti”.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "tarkista"
+  },
+  "found": {
+    "message": "Löytyi: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Piilota elementti…"
+  },
+  "undo": {
+    "message": "Kumoa viimeisin oma piilotus"
+  },
+  "allSettings": {
+    "message": "Kaikki asetukset"
+  },
+  "lead": {
+    "message": "Valitut kohteet piilotetaan. Muutokset tallentuvat automaattisesti ja tulevat voimaan avoimissa välilehdissä ilman uudelleenlatausta."
+  },
+  "customTitle": {
+    "message": "Omat piilotuksesi"
+  },
+  "customNone": {
+    "message": "Ei vielä yhtään. Avaa laajennuksen ponnahdusikkuna Google-sivulla ja valitse ”Piilota elementti”."
+  },
+  "remove": {
+    "message": "Poista"
+  },
+  "saved": {
+    "message": "Tallennettu"
+  },
+  "note": {
+    "message": "Jos Google nimeää sivun elementtejä uudelleen, sääntö voi lakata toimimasta. Päivitä laajennus tai ilmoita, mikä kohde ei enää piiloudu."
+  },
+  "pickerTip": {
+    "message": "Napsauta piilotettavaa elementtiä. Peruuta painamalla Esc."
+  },
+  "saveFailed": {
+    "message": "Sääntöä ei voitu tallentaa. Poista joitakin omia sääntöjä asetussivulla ja yritä uudelleen."
+  },
+  "l_panel": {
+    "message": "Geminin sivupaneeli"
+  },
+  "l_askbutton": {
+    "message": "”Kysy Geminiltä” -painike"
+  },
+  "l_bottombar": {
+    "message": "Dokumenttien alapalkki"
+  },
+  "l_refine": {
+    "message": "Valintaikkunan ”Hienosäädä”-painike"
+  },
+  "l_menus": {
+    "message": "Gemini-kohdat valikoissa"
+  },
+  "l_listen": {
+    "message": "”Kuuntele tämä välilehti”"
+  },
+  "l_sidetools": {
+    "message": "Tekoälypainikkeet Slidesin sivupalkissa"
+  },
+  "l_drivechip": {
+    "message": "Driven ”Kysy Geminiltä” -chip"
+  },
+  "l_drivemenu": {
+    "message": "Gemini-kohta Driven hiiren kakkospainikkeen valikossa"
+  },
+  "l_compose": {
+    "message": "”Auta kirjoittamaan”"
+  },
+  "l_gmailsummary": {
+    "message": "Gmailin tekoälytiivistelmät"
+  },
+  "l_smartreply": {
+    "message": "Gmailin ehdotetut vastaukset"
+  },
+  "l_overview": {
+    "message": "Tekoälyn tiivistelmä"
+  },
+  "l_aimode": {
+    "message": "”Tekoälytila”-painike ja -välilehti"
+  },
+  "l_webonly": {
+    "message": "Vain verkkotulokset"
+  },
+  "l_chatai": {
+    "message": "Chatin tekoälytiivistelmät"
+  },
+  "l_meetai": {
+    "message": "Gemini-painikkeet Meetissä"
+  },
+  "l_calendarai": {
+    "message": "Gemini-painikkeet Kalenterissa"
+  },
+  "l_sidebar": {
+    "message": "google.comin sivupalkki"
+  }
+}

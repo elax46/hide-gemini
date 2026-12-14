@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Ocultar Gemini en Google Workspace"
+  },
+  "extDesc": {
+    "message": "Oculta Gemini y los elementos de IA en Documentos, Hojas de cálculo, Presentaciones, Drive, Gmail, Chat, Meet, Calendar y Búsqueda."
+  },
+  "actionTitle": {
+    "message": "Ocultar Gemini"
+  },
+  "hideAll": {
+    "message": "Ocultar Gemini en todas partes"
+  },
+  "unsupported": {
+    "message": "No hay nada que hacer en esta pestaña. Si es una página de Google compatible, recárgala una vez."
+  },
+  "pauseOn": {
+    "message": "Pausar en $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Elementos ocultos en esta página: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "No se está ocultando nada en esta página."
+  },
+  "mayBroken": {
+    "message": "Puede que haya dejado de funcionar: $P1$. Usa «Ocultar un elemento» como solución provisional.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "revisar"
+  },
+  "found": {
+    "message": "$P1$ encontrados",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Ocultar un elemento…"
+  },
+  "undo": {
+    "message": "Deshacer el último elemento oculto"
+  },
+  "allSettings": {
+    "message": "Todos los ajustes"
+  },
+  "lead": {
+    "message": "Los elementos marcados se ocultan. Los cambios se guardan solos y se aplican a las pestañas abiertas sin recargar."
+  },
+  "customTitle": {
+    "message": "Tus elementos ocultos"
+  },
+  "customNone": {
+    "message": "Aún no hay ninguno. Abre el popup de la barra de herramientas en una página de Google y elige «Ocultar un elemento»."
+  },
+  "remove": {
+    "message": "Quitar"
+  },
+  "saved": {
+    "message": "Guardado"
+  },
+  "note": {
+    "message": "Si Google cambia el nombre de los elementos de la página, una regla puede dejar de funcionar. Actualiza la extensión o avisa de qué elemento ya no se oculta."
+  },
+  "pickerTip": {
+    "message": "Haz clic en el elemento que quieres ocultar. Pulsa Esc para cancelar."
+  },
+  "saveFailed": {
+    "message": "No se pudo guardar esta regla. Elimina algunas reglas personalizadas en la página de opciones e inténtalo de nuevo."
+  },
+  "l_panel": {
+    "message": "Panel lateral de Gemini"
+  },
+  "l_askbutton": {
+    "message": "Botón «Preguntar a Gemini»"
+  },
+  "l_bottombar": {
+    "message": "Barra inferior de Documentos"
+  },
+  "l_refine": {
+    "message": "Botón «Perfeccionar» del popup"
+  },
+  "l_menus": {
+    "message": "Entradas de Gemini en los menús"
+  },
+  "l_listen": {
+    "message": "«Escuchar esta pestaña»"
+  },
+  "l_sidetools": {
+    "message": "Botones de IA en el lateral de Presentaciones"
+  },
+  "l_drivechip": {
+    "message": "Chip «Preguntar a Gemini» de Drive"
+  },
+  "l_drivemenu": {
+    "message": "Entrada de Gemini en el menú contextual de Drive"
+  },
+  "l_compose": {
+    "message": "«Ayúdame a escribir»"
+  },
+  "l_gmailsummary": {
+    "message": "Resúmenes de IA de Gmail"
+  },
+  "l_smartreply": {
+    "message": "Respuestas sugeridas de Gmail"
+  },
+  "l_overview": {
+    "message": "Vista creada con IA"
+  },
+  "l_aimode": {
+    "message": "Botón y pestaña «Modo IA»"
+  },
+  "l_webonly": {
+    "message": "Solo resultados web"
+  },
+  "l_chatai": {
+    "message": "Resúmenes de IA de Chat"
+  },
+  "l_meetai": {
+    "message": "Botones de Gemini en Meet"
+  },
+  "l_calendarai": {
+    "message": "Botones de Gemini en Calendar"
+  },
+  "l_sidebar": {
+    "message": "Barra lateral de google.com"
+  }
+}

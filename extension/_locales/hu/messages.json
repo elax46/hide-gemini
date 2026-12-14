@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "Gemini elrejtése a Google Workspace-ben"
+  },
+  "extDesc": {
+    "message": "Elrejti a Geminit és az MI-elemeket a Dokumentumokban, Táblázatokban, Prezentációkban, Drive-ban, Gmailben, Chatben, Meetben, Naptárban és a Keresésben."
+  },
+  "actionTitle": {
+    "message": "Gemini elrejtése"
+  },
+  "hideAll": {
+    "message": "Gemini elrejtése mindenhol"
+  },
+  "unsupported": {
+    "message": "Ezen a lapon nincs teendő. Ha támogatott Google-oldal, töltsd be újra egyszer."
+  },
+  "pauseOn": {
+    "message": "Szüneteltetés itt: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenCount": {
+    "message": "Elrejtett elemek ezen az oldalon: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingHidden": {
+    "message": "Ezen az oldalon semmi sincs elrejtve."
+  },
+  "mayBroken": {
+    "message": "Lehet, hogy leállt: $P1$. Ideiglenesen használd az „Elem elrejtése” funkciót.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeCheck": {
+    "message": "ellenőrzés"
+  },
+  "found": {
+    "message": "$P1$ találat",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pick": {
+    "message": "Elem elrejtése…"
+  },
+  "undo": {
+    "message": "Utolsó egyéni elrejtés visszavonása"
+  },
+  "allSettings": {
+    "message": "Minden beállítás"
+  },
+  "lead": {
+    "message": "A bejelölt elemek el vannak rejtve. A módosítások automatikusan mentődnek, és újratöltés nélkül érvényesek a megnyitott lapokon."
+  },
+  "customTitle": {
+    "message": "Egyéni elrejtéseid"
+  },
+  "customNone": {
+    "message": "Még nincs. Nyisd meg a bővítmény felugró ablakát egy Google-oldalon, és válaszd az „Elem elrejtése” lehetőséget."
+  },
+  "remove": {
+    "message": "Eltávolítás"
+  },
+  "saved": {
+    "message": "Mentve"
+  },
+  "note": {
+    "message": "Ha a Google átnevezi az oldalelemeket, egy szabály leállhat. Frissítsd a bővítményt, vagy jelezd, melyik elem nem rejtődik el többé."
+  },
+  "pickerTip": {
+    "message": "Kattints az elrejteni kívánt elemre. A megszakításhoz nyomd meg az Esc billentyűt."
+  },
+  "saveFailed": {
+    "message": "A szabályt nem sikerült menteni. Távolíts el néhány egyéni szabályt a beállítások oldalon, és próbáld újra."
+  },
+  "l_panel": {
+    "message": "Gemini oldalsó panel"
+  },
+  "l_askbutton": {
+    "message": "„Kérdezd a Geminit” gomb"
+  },
+  "l_bottombar": {
+    "message": "Alsó sáv a Dokumentumokban"
+  },
+  "l_refine": {
+    "message": "„Finomítás” gomb a kijelölés felugró ablakában"
+  },
+  "l_menus": {
+    "message": "Gemini-elemek a menükben"
+  },
+  "l_listen": {
+    "message": "„Ezen lap meghallgatása”"
+  },
+  "l_sidetools": {
+    "message": "MI-gombok a Prezentációk oldalsávjában"
+  },
+  "l_drivechip": {
+    "message": "Drive „Kérdezd a Geminit” chipje"
+  },
+  "l_drivemenu": {
+    "message": "Gemini-elem a Drive jobb gombos menüjében"
+  },
+  "l_compose": {
+    "message": "„Segíts írni”"
+  },
+  "l_gmailsummary": {
+    "message": "Gmail MI-összefoglalók"
+  },
+  "l_smartreply": {
+    "message": "Gmail javasolt válaszok"
+  },
+  "l_overview": {
+    "message": "MI-áttekintés"
+  },
+  "l_aimode": {
+    "message": "„MI-mód” gomb és lap"
+  },
+  "l_webonly": {
+    "message": "Csak webes találatok"
+  },
+  "l_chatai": {
+    "message": "Chat MI-összefoglalók"
+  },
+  "l_meetai": {
+    "message": "Gemini-gombok a Meetben"
+  },
+  "l_calendarai": {
+    "message": "Gemini-gombok a Naptárban"
+  },
+  "l_sidebar": {
+    "message": "A google.com oldalsávja"
+  }
+}
