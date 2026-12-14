@@ -1,0 +1,12 @@
+{
+  "name": "hide-gemini-extension",
+  "private": true,
+  "description": "Development tooling only. The extension itself has no dependencies.",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "lint:firefox": "web-ext lint --source-dir ."
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}
