@@ -4,9 +4,7 @@
 
 A small browser extension that hides Gemini and AI buttons, panels and prompts in Google Docs, Sheets, Slides, Drive, Gmail, Chat, Meet, Calendar and Search.
 
-## Download
-
-Build the packages yourself with `python3 build.py` (see below) and publish them from your own releases page. The extension is not in any browser's add-on store, so it is installed by hand using the steps below.
+The extension is not in any browser's add-on store, so it is installed by hand using the steps below.
 
 <img src="docs/popup.png" alt="The toolbar popup, shown with sample data" width="360">
 
@@ -61,15 +59,6 @@ Firefox removes temporary add-ons when it closes. A permanent install needs a co
 3. In **Settings → Extensions**, enable it and allow it on the Google sites.
 
 Safari removes temporary extensions after a while and when it quits. A permanent install needs a signed app built with Xcode and an Apple Developer account.
-
-## Browser status
-
-| Browser | Status |
-|---|---|
-| Chrome | Docs features tried on real pages. New in 1.6.0 (Gmail summaries and replies, Chat, Meet, Calendar, Web results only) not yet tried on real pages |
-| Edge | Same package as Chrome, not yet tested |
-| Firefox | Not yet tested |
-| Safari | Not yet tested |
 
 ## Privacy
 
