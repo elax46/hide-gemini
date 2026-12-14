@@ -1,6 +1,8 @@
 # Hide Gemini in Google
 
-A small browser extension that hides Gemini and AI buttons, panels and prompts in Google Docs, Sheets, Slides, Drive, Gmail, Chat, Meet, Calendar and Search. This version adds a translated interface and an option to remove the left sidebar of the google.com home page.
+<img src="docs/logo.png">
+
+A small browser extension that hides Gemini and AI buttons, panels and prompts in Google Docs, Sheets, Slides, Drive, Gmail, Chat, Meet, Calendar and Search.
 
 ## Download
 
