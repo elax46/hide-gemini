@@ -103,8 +103,7 @@ This project is a fork and builds on the work of others:
   - 1.5.0: toolbar popup, broken-rule warnings, element picker and per-browser packages.
   - 1.6.0: Gmail AI summaries and suggested replies, Chat, Meet and Calendar rules, and "Web results only".
 
-Some Gmail and Chat selectors come from [Stevo's AI Blocklist](https://github.com/Stevoisiak/Stevos-GenAI-Blocklist) (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
+Some Gmail and Chat selectors come from [Stevo's AI Blocklist](https://github.com/Stevoisiak/Stevos-GenAI-Blocklist) (MIT).
 ## Disclaimer
 
 This project is not affiliated with or endorsed by Google. Gemini and Google Workspace are trademarks of Google LLC.
