@@ -7,6 +7,6 @@
     "lint:firefox": "web-ext lint --source-dir ."
   },
   "devDependencies": {
-    "jsdom": "^26.1.0"
+    "jsdom": "^31.3.0"
   }
 }
