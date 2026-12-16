@@ -1,0 +1,17 @@
+version: 2
+updates:
+  # The actions in .github/workflows are pinned by commit hash; Dependabot
+  # proposes new hashes together with the version comment.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+
+  # jsdom, used only by the tests.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly

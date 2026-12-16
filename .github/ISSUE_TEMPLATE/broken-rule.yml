@@ -1,0 +1,56 @@
+name: Something is not hidden (or hidden by mistake)
+description: A Gemini element is still visible, or something else disappeared.
+labels: [bug]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Google Docs
+        - Google Sheets
+        - Google Slides
+        - Google Drive
+        - Gmail
+        - Google Chat
+        - Google Meet
+        - Google Calendar
+        - Google Search
+        - google.com home page (sidebar)
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options: [Chrome, Edge, Firefox, Safari, Other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Extension version
+      description: Shown on the extensions page, for example 1.7.0.
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language of the Google page
+      description: Some rules match English labels only, so this matters.
+      placeholder: Italian
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you see?
+      description: Which element is still visible, or what disappeared by mistake. A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: html
+    attributes:
+      label: HTML of the element (optional, but it speeds things up)
+      description: Right-click the element, choose Inspect, then right-click the highlighted line and choose Copy > Copy outerHTML. Remove anything personal first.
+      render: html

@@ -1,0 +1,18 @@
+name: Translation fix or new language
+description: A wrong or awkward translation, or a language that is missing.
+labels: [translation]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Italian (it)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should change?
+      description: The current text and the text you suggest. For a new language, say so and you can add it yourself in tools/locales.py.
+    validations:
+      required: true
