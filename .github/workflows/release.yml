@@ -1,12 +1,17 @@
 name: Release
-
-# Push a tag such as v1.7.1 to publish a GitHub release with one zip per browser.
 on:
   push:
-    tags: ["v*"]
+    branches: [main]
+    paths:
+      - extension/manifest.json
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
 
 jobs:
   release:
@@ -14,39 +19,65 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      - name: Read the version and check whether it is already released
+        id: version
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          version=$(python3 -c "import json; print(json.load(open('extension/manifest.json'))['version'])")
+          if ! echo "$version" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'; then
+            echo "::error::Version '$version' in extension/manifest.json is not in the form x.y.z."
+            exit 1
+          fi
+          echo "tag=v$version" >> "$GITHUB_OUTPUT"
+          if gh release view "v$version" >/dev/null 2>&1; then
+            echo "Release v$version already exists, nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Version $version is new: publishing v$version."
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.version.outputs.skip == 'false'
         with:
           python-version: "3.12"
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: steps.version.outputs.skip == 'false'
         with:
           node-version: 22
           cache: npm
 
-      - run: npm ci
-
-      - name: Tag matches the manifest version
-        run: |
-          version=$(python3 -c "import json; print(json.load(open('extension/manifest.json'))['version'])")
-          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
-            echo "::error::Tag $GITHUB_REF_NAME does not match manifest version $version. Bump extension/manifest.json first."
-            exit 1
-          fi
+      - name: Install dependencies
+        if: steps.version.outputs.skip == 'false'
+        run: npm ci
 
       - name: Locales are up to date
+        if: steps.version.outputs.skip == 'false'
         run: |
           python3 tools/locales.py
-          test -z "$(git status --porcelain -- extension/_locales)"
+          test -z "$(git status --porcelain -- extension/_locales)" || {
+            echo "::error::extension/_locales is out of date. Run python3 tools/locales.py and commit the result."
+            exit 1
+          }
 
-      - run: npm test
+      - name: Test
+        if: steps.version.outputs.skip == 'false'
+        run: npm test
 
-      - run: python3 build.py
+      - name: Build packages
+        if: steps.version.outputs.skip == 'false'
+        run: python3 build.py
 
+      # gh creates the tag on the commit that was pushed and then the release.
       - name: Publish release
+        if: steps.version.outputs.skip == 'false'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.version.outputs.tag }}
         run: |
-          gh release create "$GITHUB_REF_NAME" dist/*.zip \
-            --verify-tag \
-            --title "$GITHUB_REF_NAME" \
+          gh release create "$TAG" dist/*.zip \
+            --target "$GITHUB_SHA" \
+            --title "$TAG" \
             --generate-notes
