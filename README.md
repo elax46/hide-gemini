@@ -4,8 +4,6 @@
 
 A small browser extension that hides Gemini and AI buttons, panels and prompts in Google Docs, Sheets, Slides, Drive, Gmail, Chat, Meet, Calendar and Search.
 
-The extension is not in any browser's add-on store, so it is installed by hand using the steps below.
-
 ## Download
 
 <p align="center">
@@ -16,26 +14,6 @@ The extension is not in any browser's add-on store, so it is installed by hand u
 </p>
 
 The buttons download the latest version from the [releases page](../../releases/latest). The extension is not in any browser's add-on store, so it is installed by hand using the steps below.
-
-## Features
-
-- **Per-feature toggles** for each thing it hides.
-- **Web results only** (optional, off by default): opens Google searches in the plain "Web" view.
-- **Toolbar popup** with a master switch, per-site pause and a count of hidden items.
-- **Broken-rule warning** when an element that used to be found keeps going missing.
-- **Translated interface** in 35 languages (see below), picked automatically from the browser language.
-- **Google.com left sidebar** (experimental): removes the narrow column with the Google logo and the new-chat icon on the search home page.
-- **Hide an element:** click any other element on a supported page to hide it.
-
-| Where | What it hides |
-|---|---|
-| Docs, Sheets, Slides | Gemini side panel, "Ask Gemini" button, Docs bottom bar, "Refine" popup button, AI menu entries, "Listen to this tab", Slides AI side buttons |
-| Drive | "Ask Gemini" chip and right-click menu entry |
-| Gmail | "Help me write", AI summaries, suggested replies |
-| Chat | "Ask Gemini", AI summarize buttons |
-| Meet | "Ask Gemini", "Take notes with Gemini" |
-| Calendar | "Ask Gemini", "Help me schedule" |
-| Search | AI Overview, "AI Mode" button and tab, left sidebar on the home page |
 
 ## Install
 
@@ -68,6 +46,26 @@ Firefox removes temporary add-ons when it closes. A permanent install needs a co
 3. In **Settings → Extensions**, enable it and allow it on the Google sites.
 
 Safari removes temporary extensions after a while and when it quits. A permanent install needs a signed app built with Xcode and an Apple Developer account.
+
+## Features
+
+- **Per-feature toggles** for each thing it hides.
+- **Web results only** (optional, off by default): opens Google searches in the plain "Web" view.
+- **Toolbar popup** with a master switch, per-site pause and a count of hidden items.
+- **Broken-rule warning** when an element that used to be found keeps going missing.
+- **Translated interface** in 35 languages (see below), picked automatically from the browser language.
+- **Google.com left sidebar** (experimental): removes the narrow column with the Google logo and the new-chat icon on the search home page.
+- **Hide an element:** click any other element on a supported page to hide it.
+
+| Where | What it hides |
+|---|---|
+| Docs, Sheets, Slides | Gemini side panel, "Ask Gemini" button, Docs bottom bar, "Refine" popup button, AI menu entries, "Listen to this tab", Slides AI side buttons |
+| Drive | "Ask Gemini" chip and right-click menu entry |
+| Gmail | "Help me write", AI summaries, suggested replies |
+| Chat | "Ask Gemini", AI summarize buttons |
+| Meet | "Ask Gemini", "Take notes with Gemini" |
+| Calendar | "Ask Gemini", "Help me schedule" |
+| Search | AI Overview, "AI Mode" button and tab, left sidebar on the home page |
 
 ## Privacy
 
