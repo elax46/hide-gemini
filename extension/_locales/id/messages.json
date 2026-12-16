@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Sidebar google.com"
+  },
+  "updateAvailable": {
+    "message": "Versi $P1$ tersedia.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Lihat rilis"
+  },
+  "updateDismiss": {
+    "message": "Tutup"
+  },
+  "checkUpdates": {
+    "message": "Periksa pembaruan di GitHub"
   }
 }

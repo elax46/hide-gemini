@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Bočna traka na google.com"
+  },
+  "updateAvailable": {
+    "message": "Dostupna je verzija $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Prikaži izdanje"
+  },
+  "updateDismiss": {
+    "message": "Zatvori"
+  },
+  "checkUpdates": {
+    "message": "Provjeravaj ažuriranja na GitHubu"
   }
 }

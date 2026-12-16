@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Zijbalk op google.com"
+  },
+  "updateAvailable": {
+    "message": "Versie $P1$ is beschikbaar.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Release bekijken"
+  },
+  "updateDismiss": {
+    "message": "Sluiten"
+  },
+  "checkUpdates": {
+    "message": "Op GitHub naar updates zoeken"
   }
 }

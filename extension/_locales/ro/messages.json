@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Bara laterală de pe google.com"
+  },
+  "updateAvailable": {
+    "message": "Versiunea $P1$ este disponibilă.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Vezi versiunea"
+  },
+  "updateDismiss": {
+    "message": "Închide"
+  },
+  "checkUpdates": {
+    "message": "Caută actualizări pe GitHub"
   }
 }

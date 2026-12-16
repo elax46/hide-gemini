@@ -23,8 +23,9 @@ FEATURES = [
     "drivechip", "drivemenu", "compose", "gmailsummary", "smartreply",
     "overview", "aimode", "webonly", "chatai", "meetai", "calendarai", "sidebar",
 ]
-KEYS = UI_KEYS + ["l_" + f for f in FEATURES]
-WITH_SUB = {"pauseOn", "hiddenCount", "mayBroken", "found"}
+EXTRA_KEYS = ["updateAvailable", "updateView", "updateDismiss", "checkUpdates"]
+KEYS = UI_KEYS + ["l_" + f for f in FEATURES] + EXTRA_KEYS
+WITH_SUB = {"pauseOn", "hiddenCount", "mayBroken", "found", "updateAvailable"}
 
 LANGS = {}
 
@@ -1617,6 +1618,49 @@ for _lang, _phrase in NOTE_LINK.items():
     assert _phrase in _values[NOTE], f"{_lang}: link phrase not found in note"
     _values[NOTE] = _values[NOTE].replace(_phrase, "[[" + _phrase + "]]")
     LANGS[_lang] = _values
+
+# Strings added with the update check, in the order of EXTRA_KEYS:
+# update available ($1 = version), view release, dismiss, options checkbox.
+EXTRA = {
+    "en": ["Version $1 is available.", "View release", "Dismiss", "Check GitHub for updates"],
+    "it": ["È disponibile la versione $1.", "Vedi la release", "Chiudi", "Controlla gli aggiornamenti su GitHub"],
+    "es": ["Hay una versión nueva: $1.", "Ver versión", "Descartar", "Buscar actualizaciones en GitHub"],
+    "fr": ["La version $1 est disponible.", "Voir la version", "Ignorer", "Rechercher des mises à jour sur GitHub"],
+    "de": ["Version $1 ist verfügbar.", "Release ansehen", "Ausblenden", "Auf GitHub nach Updates suchen"],
+    "pt_BR": ["A versão $1 está disponível.", "Ver versão", "Dispensar", "Verificar atualizações no GitHub"],
+    "pt_PT": ["A versão $1 está disponível.", "Ver versão", "Ignorar", "Procurar atualizações no GitHub"],
+    "nl": ["Versie $1 is beschikbaar.", "Release bekijken", "Sluiten", "Op GitHub naar updates zoeken"],
+    "pl": ["Dostępna jest wersja $1.", "Zobacz wydanie", "Odrzuć", "Sprawdzaj aktualizacje na GitHubie"],
+    "ru": ["Доступна версия $1.", "Открыть релиз", "Скрыть", "Проверять обновления на GitHub"],
+    "uk": ["Доступна версія $1.", "Відкрити реліз", "Сховати", "Перевіряти оновлення на GitHub"],
+    "tr": ["$1 sürümü kullanılabilir.", "Sürümü görüntüle", "Kapat", "GitHub'da güncellemeleri denetle"],
+    "ja": ["バージョン $1 が利用できます。", "リリースを見る", "閉じる", "GitHub で更新を確認する"],
+    "ko": ["버전 $1을(를) 사용할 수 있습니다.", "릴리스 보기", "닫기", "GitHub에서 업데이트 확인"],
+    "zh_CN": ["有新版本 $1。", "查看发布", "忽略", "在 GitHub 上检查更新"],
+    "zh_TW": ["有新版本 $1。", "查看發行版", "略過", "在 GitHub 上檢查更新"],
+    "ar": ["الإصدار $1 متاح.", "عرض الإصدار", "إخفاء", "التحقق من التحديثات على GitHub"],
+    "he": ["גרסה $1 זמינה.", "צפייה בגרסה", "סגירה", "בדיקת עדכונים ב-GitHub"],
+    "hi": ["संस्करण $1 उपलब्ध है।", "रिलीज़ देखें", "बंद करें", "GitHub पर अपडेट जाँचें"],
+    "id": ["Versi $1 tersedia.", "Lihat rilis", "Tutup", "Periksa pembaruan di GitHub"],
+    "vi": ["Đã có phiên bản $1.", "Xem bản phát hành", "Đóng", "Kiểm tra bản cập nhật trên GitHub"],
+    "th": ["มีเวอร์ชัน $1 พร้อมใช้งาน", "ดูรุ่นที่เผยแพร่", "ปิด", "ตรวจสอบการอัปเดตบน GitHub"],
+    "sv": ["Version $1 finns tillgänglig.", "Visa version", "Stäng", "Sök efter uppdateringar på GitHub"],
+    "da": ["Version $1 er tilgængelig.", "Se version", "Luk", "Søg efter opdateringer på GitHub"],
+    "no": ["Versjon $1 er tilgjengelig.", "Se versjon", "Lukk", "Se etter oppdateringer på GitHub"],
+    "fi": ["Versio $1 on saatavilla.", "Näytä julkaisu", "Sulje", "Tarkista päivitykset GitHubista"],
+    "cs": ["Je dostupná verze $1.", "Zobrazit vydání", "Zavřít", "Kontrolovat aktualizace na GitHubu"],
+    "sk": ["Je dostupná verzia $1.", "Zobraziť vydanie", "Zavrieť", "Kontrolovať aktualizácie na GitHube"],
+    "hu": ["Elérhető a(z) $1 verzió.", "Kiadás megtekintése", "Bezárás", "Frissítések keresése a GitHubon"],
+    "ro": ["Versiunea $1 este disponibilă.", "Vezi versiunea", "Închide", "Caută actualizări pe GitHub"],
+    "bg": ["Налична е версия $1.", "Преглед на изданието", "Затваряне", "Проверка за актуализации в GitHub"],
+    "el": ["Διαθέσιμη η έκδοση $1.", "Προβολή έκδοσης", "Παράβλεψη", "Έλεγχος για ενημερώσεις στο GitHub"],
+    "hr": ["Dostupna je verzija $1.", "Prikaži izdanje", "Zatvori", "Provjeravaj ažuriranja na GitHubu"],
+    "ca": ["Hi ha disponible la versió $1.", "Mostra la versió", "Tanca", "Cerca actualitzacions a GitHub"],
+    "ms": ["Versi $1 tersedia.", "Lihat keluaran", "Tutup", "Semak kemas kini di GitHub"],
+}
+EXTRA["nb"] = EXTRA["no"]
+for _lang, _strings in EXTRA.items():
+    LANGS[_lang] = list(LANGS[_lang]) + _strings
 
 
 def check():

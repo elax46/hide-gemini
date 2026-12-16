@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Боковая панель на google.com"
+  },
+  "updateAvailable": {
+    "message": "Доступна версия $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Открыть релиз"
+  },
+  "updateDismiss": {
+    "message": "Скрыть"
+  },
+  "checkUpdates": {
+    "message": "Проверять обновления на GitHub"
   }
 }

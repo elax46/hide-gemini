@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Πλαϊνή γραμμή στο google.com"
+  },
+  "updateAvailable": {
+    "message": "Διαθέσιμη η έκδοση $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Προβολή έκδοσης"
+  },
+  "updateDismiss": {
+    "message": "Παράβλεψη"
+  },
+  "checkUpdates": {
+    "message": "Έλεγχος για ενημερώσεις στο GitHub"
   }
 }

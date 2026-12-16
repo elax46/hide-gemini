@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "google.comin sivupalkki"
+  },
+  "updateAvailable": {
+    "message": "Versio $P1$ on saatavilla.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Näytä julkaisu"
+  },
+  "updateDismiss": {
+    "message": "Sulje"
+  },
+  "checkUpdates": {
+    "message": "Tarkista päivitykset GitHubista"
   }
 }

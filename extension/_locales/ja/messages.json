@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "google.com のサイドバー"
+  },
+  "updateAvailable": {
+    "message": "バージョン $P1$ が利用できます。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "リリースを見る"
+  },
+  "updateDismiss": {
+    "message": "閉じる"
+  },
+  "checkUpdates": {
+    "message": "GitHub で更新を確認する"
   }
 }

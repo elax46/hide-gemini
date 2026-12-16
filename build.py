@@ -24,12 +24,19 @@ TARGETS = {
 }
 
 
+# Chrome and Edge run js/background.js as a service worker (set in the source
+# manifest). Firefox and Safari take background scripts instead.
+SCRIPT_BACKGROUND = {"firefox", "safari"}
+
+
 def main():
     base = json.loads((SOURCE / "manifest.json").read_text())
     DIST.mkdir(exist_ok=True)
     for browser, settings in TARGETS.items():
         manifest = dict(base)
         manifest.pop("browser_specific_settings", None)
+        if browser in SCRIPT_BACKGROUND:
+            manifest["background"] = {"scripts": ["js/update.js", "js/background.js"]}
         if settings:
             manifest["browser_specific_settings"] = settings
         # Keep versioned archives and publish stable names used by README links.

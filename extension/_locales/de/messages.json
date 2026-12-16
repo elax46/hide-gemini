@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Seitenleiste auf google.com"
+  },
+  "updateAvailable": {
+    "message": "Version $P1$ ist verfügbar.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Release ansehen"
+  },
+  "updateDismiss": {
+    "message": "Ausblenden"
+  },
+  "checkUpdates": {
+    "message": "Auf GitHub nach Updates suchen"
   }
 }

@@ -13,4 +13,8 @@ button {
   background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: 8px;
 }
 a { color: var(--accent); }
+.update { border: 1px solid var(--accent); border-radius: 8px; padding: 8px 10px; margin-bottom: 10px; background: var(--card); }
+.update p { margin: 0 0 6px; font-weight: 600; }
+.update .row { display: flex; gap: 12px; align-items: center; justify-content: space-between; }
+.update button { width: auto; margin: 0; padding: 3px 10px; }
 [hidden] { display: none !important; }

@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Boční panel na google.com"
+  },
+  "updateAvailable": {
+    "message": "Je dostupná verze $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Zobrazit vydání"
+  },
+  "updateDismiss": {
+    "message": "Zavřít"
+  },
+  "checkUpdates": {
+    "message": "Kontrolovat aktualizace na GitHubu"
   }
 }

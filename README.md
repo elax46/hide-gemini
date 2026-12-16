@@ -55,6 +55,7 @@ Safari removes temporary extensions after a while and when it quits. A permanent
 - **Broken-rule warning** when an element that used to be found keeps going missing.
 - **Translated interface** in 35 languages (see below), picked automatically from the browser language.
 - **Google.com left sidebar** (experimental): removes the narrow column with the Google logo and the new-chat icon on the search home page.
+- **Update notice:** a **NEW** badge and a message in the popup when a newer release is published on GitHub. Can be turned off.
 - **Hide an element:** click any other element on a supported page to hide it.
 
 | Where | What it hides |
@@ -66,10 +67,6 @@ Safari removes temporary extensions after a while and when it quits. A permanent
 | Meet | "Ask Gemini", "Take notes with Gemini" |
 | Calendar | "Ask Gemini", "Help me schedule" |
 | Search | AI Overview, "AI Mode" button and tab, left sidebar on the home page |
-
-## Privacy
-
-The only permission requested is `storage`, used to save your settings. The extension makes no network requests and collects no data. If your browser syncs extension settings, your choices and custom hide rules sync with it.
 
 ## Limitations
 

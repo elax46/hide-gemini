@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Google.com side bar"
+  },
+  "updateAvailable": {
+    "message": "Version $P1$ is available.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "View release"
+  },
+  "updateDismiss": {
+    "message": "Dismiss"
+  },
+  "checkUpdates": {
+    "message": "Check GitHub for updates"
   }
 }

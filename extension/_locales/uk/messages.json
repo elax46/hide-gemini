@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Бічна панель на google.com"
+  },
+  "updateAvailable": {
+    "message": "Доступна версія $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Відкрити реліз"
+  },
+  "updateDismiss": {
+    "message": "Сховати"
+  },
+  "checkUpdates": {
+    "message": "Перевіряти оновлення на GitHub"
   }
 }

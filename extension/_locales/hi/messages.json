@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "google.com का साइडबार"
+  },
+  "updateAvailable": {
+    "message": "संस्करण $P1$ उपलब्ध है।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "रिलीज़ देखें"
+  },
+  "updateDismiss": {
+    "message": "बंद करें"
+  },
+  "checkUpdates": {
+    "message": "GitHub पर अपडेट जाँचें"
   }
 }

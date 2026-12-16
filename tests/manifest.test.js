@@ -20,8 +20,14 @@ test('every file the manifest points to exists', () => {
   for (const f of files) assert.ok(fs.existsSync(path.join(EXT, f)), f);
 });
 
-test('only the storage permission is requested', () => {
-  assert.deepStrictEqual(manifest.permissions, ['storage']);
+test('only the storage and alarms permissions are requested, and no host access', () => {
+  assert.deepStrictEqual(manifest.permissions, ['storage', 'alarms']);
+  assert.strictEqual(manifest.host_permissions, undefined);
+});
+
+test('the update check has a repository to look at and a background script', () => {
+  assert.match(manifest.homepage_url, /^https:\/\/github\.com\/[^/]+\/[^/]+$/);
+  assert.ok(fs.existsSync(path.join(EXT, manifest.background.service_worker)));
 });
 
 test('content scripts run only on Google sites over https', () => {

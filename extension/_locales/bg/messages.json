@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Странична лента в google.com"
+  },
+  "updateAvailable": {
+    "message": "Налична е версия $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Преглед на изданието"
+  },
+  "updateDismiss": {
+    "message": "Затваряне"
+  },
+  "checkUpdates": {
+    "message": "Проверка за актуализации в GitHub"
   }
 }

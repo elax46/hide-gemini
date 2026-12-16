@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "google.com 側邊欄"
+  },
+  "updateAvailable": {
+    "message": "有新版本 $P1$。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "查看發行版"
+  },
+  "updateDismiss": {
+    "message": "略過"
+  },
+  "checkUpdates": {
+    "message": "在 GitHub 上檢查更新"
   }
 }

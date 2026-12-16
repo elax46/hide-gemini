@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Thanh bên của google.com"
+  },
+  "updateAvailable": {
+    "message": "Đã có phiên bản $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Xem bản phát hành"
+  },
+  "updateDismiss": {
+    "message": "Đóng"
+  },
+  "checkUpdates": {
+    "message": "Kiểm tra bản cập nhật trên GitHub"
   }
 }

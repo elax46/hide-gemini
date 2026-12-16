@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Sidofält på google.com"
+  },
+  "updateAvailable": {
+    "message": "Version $P1$ finns tillgänglig.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Visa version"
+  },
+  "updateDismiss": {
+    "message": "Stäng"
+  },
+  "checkUpdates": {
+    "message": "Sök efter uppdateringar på GitHub"
   }
 }

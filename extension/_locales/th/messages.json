@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "แถบด้านข้างของ google.com"
+  },
+  "updateAvailable": {
+    "message": "มีเวอร์ชัน $P1$ พร้อมใช้งาน",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "ดูรุ่นที่เผยแพร่"
+  },
+  "updateDismiss": {
+    "message": "ปิด"
+  },
+  "checkUpdates": {
+    "message": "ตรวจสอบการอัปเดตบน GitHub"
   }
 }

@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "סרגל הצד ב-google.com"
+  },
+  "updateAvailable": {
+    "message": "גרסה $P1$ זמינה.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "צפייה בגרסה"
+  },
+  "updateDismiss": {
+    "message": "סגירה"
+  },
+  "checkUpdates": {
+    "message": "בדיקת עדכונים ב-GitHub"
   }
 }

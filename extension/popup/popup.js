@@ -85,6 +85,21 @@
     api.runtime.openOptionsPage();
   });
 
+  // A newer release was found by the background script (js/background.js).
+  async function showUpdate() {
+    const state = await api.storage.local.get(['update', 'dismissedUpdate']);
+    const pending = hgPendingUpdate(state, api.runtime.getManifest().version);
+    $('update').hidden = !pending;
+    if (!pending) return;
+    $('update-text').textContent = hgT('updateAvailable', pending.latest);
+    $('update-link').href = pending.url;
+    $('update-dismiss').onclick = async () => {
+      await api.storage.local.set({ dismissedUpdate: pending.latest });
+      $('update').hidden = true;
+    };
+  }
+  showUpdate();
+
   api.tabs.query({ active: true, currentWindow: true }).then(([tab]) => {
     tabId = tab.id;
     render();

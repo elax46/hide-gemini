@@ -69,6 +69,15 @@
     });
   }
   renderCustom();
+  // Daily check for a newer release on GitHub (js/background.js).
+  api.storage.sync.get({ updateCheck: true }).then(({ updateCheck }) => {
+    const box = document.getElementById('updates');
+    box.checked = updateCheck !== false;
+    box.addEventListener('change', () => {
+      api.storage.sync.set({ updateCheck: box.checked }).then(() => flash(hgT('saved')));
+    });
+  });
+
   api.storage.onChanged.addListener(changes => {
     if (changes.customRules) renderCustom();
   });

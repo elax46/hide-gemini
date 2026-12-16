@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Barra laterale di google.com"
+  },
+  "updateAvailable": {
+    "message": "È disponibile la versione $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Vedi la release"
+  },
+  "updateDismiss": {
+    "message": "Chiudi"
+  },
+  "checkUpdates": {
+    "message": "Controlla gli aggiornamenti su GitHub"
   }
 }

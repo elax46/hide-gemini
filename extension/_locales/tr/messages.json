@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "google.com kenar çubuğu"
+  },
+  "updateAvailable": {
+    "message": "$P1$ sürümü kullanılabilir.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Sürümü görüntüle"
+  },
+  "updateDismiss": {
+    "message": "Kapat"
+  },
+  "checkUpdates": {
+    "message": "GitHub'da güncellemeleri denetle"
   }
 }

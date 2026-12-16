@@ -8,6 +8,13 @@
 </head>
 <body>
   <main>
+    <div id="update" class="update" hidden>
+      <p id="update-text"></p>
+      <div class="row">
+        <a id="update-link" target="_blank" rel="noopener noreferrer" data-i18n="updateView"></a>
+        <button type="button" id="update-dismiss" data-i18n="updateDismiss"></button>
+      </div>
+    </div>
     <label class="switch"><input type="checkbox" id="enabled"><span class="name" data-i18n="hideAll"></span></label>
 
     <p id="unsupported" class="note" data-i18n="unsupported" hidden></p>
@@ -25,6 +32,7 @@
   </main>
   <script src="../js/defaults.js"></script>
   <script src="../js/i18n.js"></script>
+  <script src="../js/update.js"></script>
   <script src="popup.js"></script>
 </body>
 </html>

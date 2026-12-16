@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Sidepanel på google.com"
+  },
+  "updateAvailable": {
+    "message": "Versjon $P1$ er tilgjengelig.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Se versjon"
+  },
+  "updateDismiss": {
+    "message": "Lukk"
+  },
+  "checkUpdates": {
+    "message": "Se etter oppdateringer på GitHub"
   }
 }

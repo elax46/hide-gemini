@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "الشريط الجانبي في google.com"
+  },
+  "updateAvailable": {
+    "message": "الإصدار $P1$ متاح.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "عرض الإصدار"
+  },
+  "updateDismiss": {
+    "message": "إخفاء"
+  },
+  "checkUpdates": {
+    "message": "التحقق من التحديثات على GitHub"
   }
 }

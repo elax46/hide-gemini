@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "google.com 사이드바"
+  },
+  "updateAvailable": {
+    "message": "버전 $P1$을(를) 사용할 수 있습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "릴리스 보기"
+  },
+  "updateDismiss": {
+    "message": "닫기"
+  },
+  "checkUpdates": {
+    "message": "GitHub에서 업데이트 확인"
   }
 }

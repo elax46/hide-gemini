@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "Bar sisi google.com"
+  },
+  "updateAvailable": {
+    "message": "Versi $P1$ tersedia.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Lihat keluaran"
+  },
+  "updateDismiss": {
+    "message": "Tutup"
+  },
+  "checkUpdates": {
+    "message": "Semak kemas kini di GitHub"
   }
 }

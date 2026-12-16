@@ -141,5 +141,22 @@
   },
   "l_sidebar": {
     "message": "A google.com oldalsávja"
+  },
+  "updateAvailable": {
+    "message": "Elérhető a(z) $P1$ verzió.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateView": {
+    "message": "Kiadás megtekintése"
+  },
+  "updateDismiss": {
+    "message": "Bezárás"
+  },
+  "checkUpdates": {
+    "message": "Frissítések keresése a GitHubon"
   }
 }
