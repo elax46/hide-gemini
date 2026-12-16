@@ -9,10 +9,10 @@ The extension is not in any browser's add-on store, so it is installed by hand u
 ## Download
 
 <p align="center">
-  <a href="../../releases/latest/download/hide-gemini-chrome.zip"><img src="https://img.shields.io/badge/Chrome-Download-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download for Chrome"></a>
-  <a href="../../releases/latest/download/hide-gemini-edge.zip"><img src="https://img.shields.io/badge/Edge-Download-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Download for Edge"></a>
-  <a href="../../releases/latest/download/hide-gemini-firefox.zip"><img src="https://img.shields.io/badge/Firefox-Download-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Download for Firefox"></a>
-  <a href="../../releases/latest/download/hide-gemini-safari.zip"><img src="https://img.shields.io/badge/Safari-Download-006CFF?style=for-the-badge&logo=safari&logoColor=white" alt="Download for Safari"></a>
+  <a href="https://github.com/elax46/hide-gemini/releases/latest/download/hide-gemini-chrome.zip"><img src="https://img.shields.io/badge/Chrome-Download-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download for Chrome"></a>
+  <a href="https://github.com/elax46/hide-gemini/releases/latest/download/hide-gemini-edge.zip"><img src="https://img.shields.io/badge/Edge-Download-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Download for Edge"></a>
+  <a href="https://github.com/elax46/hide-gemini/releases/latest/download/hide-gemini-firefox.zip"><img src="https://img.shields.io/badge/Firefox-Download-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Download for Firefox"></a>
+  <a href="https://github.com/elax46/hide-gemini/releases/latest/download/hide-gemini-safari.zip"><img src="https://img.shields.io/badge/Safari-Download-006CFF?style=for-the-badge&logo=safari&logoColor=white" alt="Download for Safari"></a>
 </p>
 
 The buttons download the latest version from the [releases page](../../releases/latest). The extension is not in any browser's add-on store, so it is installed by hand using the steps below.
