@@ -77,7 +77,7 @@
     "message": "Lagret"
   },
   "note": {
-    "message": "Hvis Google gir sideelementer nye navn, kan en regel slutte å virke. Oppdater utvidelsen eller meld fra om hvilket element som ikke lenger skjules."
+    "message": "Hvis Google gir sideelementer nye navn, kan en regel slutte å virke. Oppdater utvidelsen eller [[meld fra om hvilket element som ikke lenger skjules]]."
   },
   "pickerTip": {
     "message": "Klikk på elementet som skal skjules. Trykk Esc for å avbryte."

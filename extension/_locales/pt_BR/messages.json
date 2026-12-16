@@ -77,7 +77,7 @@
     "message": "Salvo"
   },
   "note": {
-    "message": "Se o Google renomear elementos da página, uma regra pode parar de funcionar. Atualize a extensão ou informe qual item deixou de ser ocultado."
+    "message": "Se o Google renomear elementos da página, uma regra pode parar de funcionar. Atualize a extensão ou [[informe qual item deixou de ser ocultado]]."
   },
   "pickerTip": {
     "message": "Clique no elemento a ocultar. Pressione Esc para cancelar."

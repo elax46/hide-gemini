@@ -77,7 +77,7 @@
     "message": "Spremljeno"
   },
   "note": {
-    "message": "Ako Google preimenuje elemente stranice, pravilo može prestati raditi. Ažurirajte proširenje ili prijavite koja se stavka više ne skriva."
+    "message": "Ako Google preimenuje elemente stranice, pravilo može prestati raditi. Ažurirajte proširenje ili [[prijavite koja se stavka više ne skriva]]."
   },
   "pickerTip": {
     "message": "Kliknite element koji želite sakriti. Pritisnite Esc za odustajanje."

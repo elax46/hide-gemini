@@ -4,6 +4,24 @@
 
   hgLocalize();
 
+  // The "note" message marks the part to link as [[...]]. It links to the
+  // issue tracker of the repository the package was built from (build.py
+  // writes homepage_url into the manifest). Without one, no link is made.
+  (function renderNote() {
+    const home = (api.runtime.getManifest().homepage_url || '').replace(/\/+$/, '');
+    const target = document.getElementById('note');
+    const parts = hgT('note').split(/\[\[(.+?)\]\]/);   // text, link, text
+    parts.forEach((part, i) => {
+      if (i % 2 === 0 || !home) { target.append(part); return; }
+      const link = document.createElement('a');
+      link.href = home + '/issues/new/choose';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = part;
+      target.append(link);
+    });
+  })();
+
   // Group titles are product names, so they are not translated.
   const GROUPS = [
     { title: 'Docs, Sheets, Slides', items: ['panel', 'askbutton', 'bottombar', 'refine', 'menus', 'listen', 'sidetools'] },

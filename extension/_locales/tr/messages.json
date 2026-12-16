@@ -77,7 +77,7 @@
     "message": "Kaydedildi"
   },
   "note": {
-    "message": "Google sayfa öğelerini yeniden adlandırırsa bir kural çalışmayı bırakabilir. Uzantıyı güncelleyin veya hangi öğenin artık gizlenmediğini bildirin."
+    "message": "Google sayfa öğelerini yeniden adlandırırsa bir kural çalışmayı bırakabilir. Uzantıyı güncelleyin veya [[hangi öğenin artık gizlenmediğini bildirin]]."
   },
   "pickerTip": {
     "message": "Gizlemek istediğiniz öğeye tıklayın. İptal için Esc'ye basın."

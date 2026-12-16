@@ -77,7 +77,7 @@
     "message": "Salvat"
   },
   "note": {
-    "message": "Dacă Google redenumește elementele paginii, o regulă poate înceta să funcționeze. Actualizează extensia sau raportează ce element nu mai este ascuns."
+    "message": "Dacă Google redenumește elementele paginii, o regulă poate înceta să funcționeze. Actualizează extensia sau [[raportează ce element nu mai este ascuns]]."
   },
   "pickerTip": {
     "message": "Fă clic pe elementul de ascuns. Apasă Esc pentru a anula."

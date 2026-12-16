@@ -6,8 +6,6 @@ A small browser extension that hides Gemini and AI buttons, panels and prompts i
 
 The extension is not in any browser's add-on store, so it is installed by hand using the steps below.
 
-<img src="docs/popup.png" alt="The toolbar popup, shown with sample data" width="360">
-
 ## Features
 
 - **Per-feature toggles** for each thing it hides.

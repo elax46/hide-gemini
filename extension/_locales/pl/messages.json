@@ -77,7 +77,7 @@
     "message": "Zapisano"
   },
   "note": {
-    "message": "Jeśli Google zmieni nazwy elementów strony, reguła może przestać działać. Zaktualizuj rozszerzenie lub zgłoś, który element nie jest już ukrywany."
+    "message": "Jeśli Google zmieni nazwy elementów strony, reguła może przestać działać. Zaktualizuj rozszerzenie lub [[zgłoś, który element nie jest już ukrywany]]."
   },
   "pickerTip": {
     "message": "Kliknij element do ukrycia. Naciśnij Esc, aby anulować."

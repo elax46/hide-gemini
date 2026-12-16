@@ -77,7 +77,7 @@
     "message": "Sparat"
   },
   "note": {
-    "message": "Om Google byter namn på sidelement kan en regel sluta fungera. Uppdatera tillägget eller rapportera vilket objekt som inte längre döljs."
+    "message": "Om Google byter namn på sidelement kan en regel sluta fungera. Uppdatera tillägget eller [[rapportera vilket objekt som inte längre döljs]]."
   },
   "pickerTip": {
     "message": "Klicka på elementet som ska döljas. Tryck på Esc för att avbryta."

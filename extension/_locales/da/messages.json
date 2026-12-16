@@ -77,7 +77,7 @@
     "message": "Gemt"
   },
   "note": {
-    "message": "Hvis Google omdøber sideelementer, kan en regel holde op med at virke. Opdater udvidelsen, eller meld hvilket element der ikke længere skjules."
+    "message": "Hvis Google omdøber sideelementer, kan en regel holde op med at virke. Opdater udvidelsen, eller [[meld hvilket element der ikke længere skjules]]."
   },
   "pickerTip": {
     "message": "Klik på det element, der skal skjules. Tryk på Esc for at annullere."

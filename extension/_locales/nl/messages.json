@@ -77,7 +77,7 @@
     "message": "Opgeslagen"
   },
   "note": {
-    "message": "Als Google elementen van de pagina hernoemt, kan een regel niet meer werken. Werk de extensie bij of meld welk item niet meer wordt verborgen."
+    "message": "Als Google elementen van de pagina hernoemt, kan een regel niet meer werken. Werk de extensie bij of [[meld welk item niet meer wordt verborgen]]."
   },
   "pickerTip": {
     "message": "Klik op het element dat je wilt verbergen. Druk op Esc om te annuleren."

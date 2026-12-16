@@ -77,7 +77,7 @@
     "message": "Salvato"
   },
   "note": {
-    "message": "Se Google rinomina gli elementi della pagina, una regola può smettere di funzionare. Aggiorna l'estensione o segnala quale elemento non viene più nascosto."
+    "message": "Se Google rinomina gli elementi della pagina, una regola può smettere di funzionare. Aggiorna l'estensione o [[segnala quale elemento non viene più nascosto]]."
   },
   "pickerTip": {
     "message": "Fai clic sull'elemento da nascondere. Premi Esc per annullare."

@@ -77,7 +77,7 @@
     "message": "Disimpan"
   },
   "note": {
-    "message": "Jika Google menukar nama elemen halaman, peraturan mungkin berhenti berfungsi. Kemas kini sambungan atau laporkan item yang tidak lagi disembunyikan."
+    "message": "Jika Google menukar nama elemen halaman, peraturan mungkin berhenti berfungsi. Kemas kini sambungan atau [[laporkan item yang tidak lagi disembunyikan]]."
   },
   "pickerTip": {
     "message": "Klik elemen yang ingin disembunyikan. Tekan Esc untuk membatalkan."

@@ -77,7 +77,7 @@
     "message": "Saved"
   },
   "note": {
-    "message": "If Google renames its page elements, a rule may stop working. Update the extension or report which item stopped hiding."
+    "message": "If Google renames its page elements, a rule may stop working. Update the extension or [[report which item stopped hiding]]."
   },
   "pickerTip": {
     "message": "Click the element to hide. Press Esc to cancel."

@@ -77,7 +77,7 @@
     "message": "Tallennettu"
   },
   "note": {
-    "message": "Jos Google nimeää sivun elementtejä uudelleen, sääntö voi lakata toimimasta. Päivitä laajennus tai ilmoita, mikä kohde ei enää piiloudu."
+    "message": "Jos Google nimeää sivun elementtejä uudelleen, sääntö voi lakata toimimasta. Päivitä laajennus tai [[ilmoita, mikä kohde ei enää piiloudu]]."
   },
   "pickerTip": {
     "message": "Napsauta piilotettavaa elementtiä. Peruuta painamalla Esc."

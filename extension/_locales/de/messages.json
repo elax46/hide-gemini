@@ -77,7 +77,7 @@
     "message": "Gespeichert"
   },
   "note": {
-    "message": "Wenn Google Seitenelemente umbenennt, kann eine Regel nicht mehr greifen. Aktualisiere die Erweiterung oder melde, welches Element nicht mehr ausgeblendet wird."
+    "message": "Wenn Google Seitenelemente umbenennt, kann eine Regel nicht mehr greifen. Aktualisiere die Erweiterung oder [[melde, welches Element nicht mehr ausgeblendet wird]]."
   },
   "pickerTip": {
     "message": "Klicke auf das Element, das ausgeblendet werden soll. Mit Esc abbrechen."

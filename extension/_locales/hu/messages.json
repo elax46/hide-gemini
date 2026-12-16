@@ -77,7 +77,7 @@
     "message": "Mentve"
   },
   "note": {
-    "message": "Ha a Google átnevezi az oldalelemeket, egy szabály leállhat. Frissítsd a bővítményt, vagy jelezd, melyik elem nem rejtődik el többé."
+    "message": "Ha a Google átnevezi az oldalelemeket, egy szabály leállhat. Frissítsd a bővítményt, vagy [[jelezd, melyik elem nem rejtődik el többé]]."
   },
   "pickerTip": {
     "message": "Kattints az elrejteni kívánt elemre. A megszakításhoz nyomd meg az Esc billentyűt."

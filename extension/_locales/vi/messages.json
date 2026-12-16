@@ -77,7 +77,7 @@
     "message": "Đã lưu"
   },
   "note": {
-    "message": "Nếu Google đổi tên các phần tử trên trang, một quy tắc có thể ngừng hoạt động. Hãy cập nhật tiện ích hoặc báo cho chúng tôi mục nào không còn bị ẩn."
+    "message": "Nếu Google đổi tên các phần tử trên trang, một quy tắc có thể ngừng hoạt động. Hãy cập nhật tiện ích hoặc [[báo cho chúng tôi mục nào không còn bị ẩn]]."
   },
   "pickerTip": {
     "message": "Nhấp vào phần tử cần ẩn. Nhấn Esc để hủy."

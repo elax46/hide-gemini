@@ -1570,6 +1570,55 @@ LANGS["ms"] = [
 ]
 
 
+# The part of the "note" message that becomes a link to the issue tracker.
+# It is wrapped as [[...]]; the options page turns it into a link (or drops
+# the brackets when the repository address is not known).
+NOTE_LINK = {
+    "en": "report which item stopped hiding",
+    "it": "segnala quale elemento non viene più nascosto",
+    "es": "avisa de qué elemento ya no se oculta",
+    "fr": "signalez l'élément qui n'est plus masqué",
+    "de": "melde, welches Element nicht mehr ausgeblendet wird",
+    "pt_BR": "informe qual item deixou de ser ocultado",
+    "pt_PT": "indique que item deixou de ser ocultado",
+    "nl": "meld welk item niet meer wordt verborgen",
+    "pl": "zgłoś, który element nie jest już ukrywany",
+    "ru": "сообщите, какой элемент больше не скрывается",
+    "uk": "повідомте, який елемент більше не приховується",
+    "tr": "hangi öğenin artık gizlenmediğini bildirin",
+    "ja": "非表示にならなくなった項目を報告してください",
+    "ko": "더 이상 숨겨지지 않는 항목을 알려 주세요",
+    "zh_CN": "反馈哪个项目不再被隐藏",
+    "zh_TW": "回報哪個項目不再被隱藏",
+    "ar": "أبلغ عن العنصر الذي لم يعد يُخفى",
+    "he": "דווחו איזה פריט כבר לא מוסתר",
+    "hi": "बताएँ कि कौन-सा आइटम अब नहीं छिप रहा",
+    "id": "laporkan item mana yang tidak lagi disembunyikan",
+    "vi": "báo cho chúng tôi mục nào không còn bị ẩn",
+    "th": "แจ้งว่ารายการใดไม่ถูกซ่อนอีกต่อไป",
+    "sv": "rapportera vilket objekt som inte längre döljs",
+    "da": "meld hvilket element der ikke længere skjules",
+    "no": "meld fra om hvilket element som ikke lenger skjules",
+    "nb": "meld fra om hvilket element som ikke lenger skjules",
+    "fi": "ilmoita, mikä kohde ei enää piiloudu",
+    "cs": "nahlaste, která položka se už neskrývá",
+    "sk": "nahláste, ktorá položka sa už neskrýva",
+    "hu": "jelezd, melyik elem nem rejtődik el többé",
+    "ro": "raportează ce element nu mai este ascuns",
+    "bg": "съобщете кой елемент вече не се скрива",
+    "el": "αναφέρετε ποιο στοιχείο δεν αποκρύπτεται πια",
+    "hr": "prijavite koja se stavka više ne skriva",
+    "ca": "informa de quin element ja no s'amaga",
+    "ms": "laporkan item yang tidak lagi disembunyikan",
+}
+NOTE = KEYS.index("note")
+for _lang, _phrase in NOTE_LINK.items():
+    _values = list(LANGS[_lang])
+    assert _phrase in _values[NOTE], f"{_lang}: link phrase not found in note"
+    _values[NOTE] = _values[NOTE].replace(_phrase, "[[" + _phrase + "]]")
+    LANGS[_lang] = _values
+
+
 def check():
     ok = True
     for lang, values in LANGS.items():

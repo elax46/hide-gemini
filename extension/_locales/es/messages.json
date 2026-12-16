@@ -77,7 +77,7 @@
     "message": "Guardado"
   },
   "note": {
-    "message": "Si Google cambia el nombre de los elementos de la página, una regla puede dejar de funcionar. Actualiza la extensión o avisa de qué elemento ya no se oculta."
+    "message": "Si Google cambia el nombre de los elementos de la página, una regla puede dejar de funcionar. Actualiza la extensión o [[avisa de qué elemento ya no se oculta]]."
   },
   "pickerTip": {
     "message": "Haz clic en el elemento que quieres ocultar. Pulsa Esc para cancelar."

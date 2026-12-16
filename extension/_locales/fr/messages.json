@@ -77,7 +77,7 @@
     "message": "Enregistré"
   },
   "note": {
-    "message": "Si Google renomme des éléments de page, une règle peut cesser de fonctionner. Mettez l'extension à jour ou signalez l'élément qui n'est plus masqué."
+    "message": "Si Google renomme des éléments de page, une règle peut cesser de fonctionner. Mettez l'extension à jour ou [[signalez l'élément qui n'est plus masqué]]."
   },
   "pickerTip": {
     "message": "Cliquez sur l'élément à masquer. Appuyez sur Échap pour annuler."

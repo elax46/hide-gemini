@@ -77,7 +77,7 @@
     "message": "Desat"
   },
   "note": {
-    "message": "Si Google canvia el nom dels elements de la pàgina, una regla pot deixar de funcionar. Actualitza l'extensió o informa de quin element ja no s'amaga."
+    "message": "Si Google canvia el nom dels elements de la pàgina, una regla pot deixar de funcionar. Actualitza l'extensió o [[informa de quin element ja no s'amaga]]."
   },
   "pickerTip": {
     "message": "Fes clic a l'element que vols amagar. Prem Esc per cancel·lar."

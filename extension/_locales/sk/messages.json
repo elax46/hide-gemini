@@ -77,7 +77,7 @@
     "message": "Uložené"
   },
   "note": {
-    "message": "Ak Google premenuje prvky stránky, pravidlo môže prestať fungovať. Aktualizujte rozšírenie alebo nahláste, ktorá položka sa už neskrýva."
+    "message": "Ak Google premenuje prvky stránky, pravidlo môže prestať fungovať. Aktualizujte rozšírenie alebo [[nahláste, ktorá položka sa už neskrýva]]."
   },
   "pickerTip": {
     "message": "Kliknite na prvok, ktorý chcete skryť. Zrušíte ho stlačením Esc."
