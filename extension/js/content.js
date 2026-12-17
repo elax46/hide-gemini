@@ -40,7 +40,7 @@
     }
     // Selectors learned on an earlier visit hide the rail from the very first
     // frame, before the detection below has had a chance to run.
-    const cached = site === 'search' && isHome() ? loadRailCache() : null;
+    const cached = site === 'search' && railKind() ? loadRailCache() : null;
     if (cached) {
       const rules = [[cached.rail, 'display']].concat((cached.shifts || []).flatMap(
         ({ sel, tags }) => tags.map(tag => [sel, tag])));
@@ -303,26 +303,35 @@
   // column against the left (or, in right-to-left languages, right) edge that
   // spans nearly the whole window height. It is tagged data-hg-sidebar and
   // hidden by the stylesheet above, so the toggle, pause and counts all work.
-  const isHome = () => site === 'search' && /^\/(webhp)?$/.test(location.pathname);
+  // The rail is drawn on the home page and, since late 2026, on the results
+  // page too. The two layouts differ, so each keeps its own cached selector.
+  // Other google.com pages (Travel, Finance, ...) have their own side columns,
+  // which must not be touched.
+  function railKind() {
+    if (site !== 'search') return null;
+    if (/^\/(webhp)?$/.test(location.pathname)) return 'home';
+    if (location.pathname === '/search') return 'results';
+    return null;
+  }
 
   const RAIL_CACHE = 'hg-rail';
   const RAIL_TTL = 7 * 24 * 3600 * 1000;  // re-learn weekly, in case Google changed the page
 
   function loadRailCache() {
     try {
-      const c = JSON.parse(localStorage.getItem(RAIL_CACHE));
+      const c = JSON.parse(localStorage.getItem(`${RAIL_CACHE}:${railKind()}`));
       return c && c.rail && Date.now() - c.at < RAIL_TTL ? c : null;
     } catch { return null; }
   }
 
   function saveRailCache(rail, shifts) {
     try {
-      localStorage.setItem(RAIL_CACHE, JSON.stringify({ rail, shifts, at: Date.now() }));
+      localStorage.setItem(`${RAIL_CACHE}:${railKind()}`, JSON.stringify({ rail, shifts, at: Date.now() }));
     } catch { /* storage unavailable: the rail is just detected again next time */ }
   }
 
   function railSide(r) {
-    if (r.width < 40 || r.width > 140 || r.top > 2 || r.height < window.innerHeight * 0.85) return null;
+    if (r.width < 24 || r.width > 140 || r.top > 2 || r.height < window.innerHeight * 0.85) return null;
     if (r.left <= 2) return 'left';
     if (r.right >= window.innerWidth - 2) return 'right';
     return null;
@@ -352,7 +361,7 @@
   }
 
   function markRail() {
-    if (!isHome() || !isActive() || !settings.sidebar || !document.body) return;
+    if (!railKind() || !isActive() || !settings.sidebar || !document.body) return;
     if (document.querySelector('[data-hg-sidebar]')) return;
     // Known from an earlier visit: tag it without measuring (it is already hidden).
     const cached = loadRailCache();
