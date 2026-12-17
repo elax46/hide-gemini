@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Søg efter opdateringer på GitHub"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: knappen «Spørg» og AI-resuméer"
   }
 }

@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Check GitHub for updates"
+  },
+  "l_youtubeai": {
+    "message": "YouTube \"Ask\" button and AI summaries"
   }
 }

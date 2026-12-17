@@ -23,7 +23,7 @@ FEATURES = [
     "drivechip", "drivemenu", "compose", "gmailsummary", "smartreply",
     "overview", "aimode", "webonly", "chatai", "meetai", "calendarai", "sidebar",
 ]
-EXTRA_KEYS = ["updateAvailable", "updateView", "updateDismiss", "checkUpdates"]
+EXTRA_KEYS = ["updateAvailable", "updateView", "updateDismiss", "checkUpdates", "l_youtubeai"]
 KEYS = UI_KEYS + ["l_" + f for f in FEATURES] + EXTRA_KEYS
 WITH_SUB = {"pauseOn", "hiddenCount", "mayBroken", "found", "updateAvailable"}
 
@@ -1659,6 +1659,48 @@ EXTRA = {
     "ms": ["Versi $1 tersedia.", "Lihat keluaran", "Tutup", "Semak kemas kini di GitHub"],
 }
 EXTRA["nb"] = EXTRA["no"]
+
+# Name of the YouTube feature (key l_youtubeai), appended to EXTRA.
+YOUTUBE = {
+    "en": 'YouTube "Ask" button and AI summaries',
+    "it": "YouTube: pulsante «Chiedi» e riepiloghi IA",
+    "es": "YouTube: botón «Preguntar» y resúmenes de IA",
+    "fr": "YouTube : bouton « Demander » et résumés IA",
+    "de": "YouTube: Schaltfläche „Fragen“ und KI-Zusammenfassungen",
+    "pt_BR": "YouTube: botão «Perguntar» e resumos de IA",
+    "pt_PT": "YouTube: botão «Perguntar» e resumos de IA",
+    "nl": "YouTube: knop ‘Vragen’ en AI-samenvattingen",
+    "pl": "YouTube: przycisk „Zapytaj” i podsumowania AI",
+    "ru": "YouTube: кнопка «Спросить» и сводки ИИ",
+    "uk": "YouTube: кнопка «Запитати» і підсумки ШІ",
+    "tr": "YouTube: «Sor» düğmesi ve yapay zeka özetleri",
+    "ja": "YouTube の「質問」ボタンと AI 要約",
+    "ko": "YouTube '질문' 버튼 및 AI 요약",
+    "zh_CN": "YouTube“提问”按钮和 AI 摘要",
+    "zh_TW": "YouTube「提問」按鈕和 AI 摘要",
+    "ar": "YouTube: زر «اسأل» وملخصات الذكاء الاصطناعي",
+    "he": "YouTube: כפתור “שאלה” וסיכומי AI",
+    "hi": "YouTube: “पूछें” बटन और AI सारांश",
+    "id": "YouTube: tombol «Tanya» dan ringkasan AI",
+    "vi": "YouTube: nút «Hỏi» và bản tóm tắt AI",
+    "th": "YouTube: ปุ่ม “ถาม” และสรุปด้วย AI",
+    "sv": "YouTube: knappen ”Fråga” och AI-sammanfattningar",
+    "da": "YouTube: knappen «Spørg» og AI-resuméer",
+    "no": "YouTube: knappen «Spør» og KI-sammendrag",
+    "fi": "YouTube: ”Kysy”-painike ja tekoälytiivistelmät",
+    "cs": "YouTube: tlačítko „Zeptat se“ a shrnutí AI",
+    "sk": "YouTube: tlačidlo „Opýtať sa“ a zhrnutia AI",
+    "hu": "YouTube: „Kérdezés” gomb és MI-összefoglalók",
+    "ro": "YouTube: butonul «Întreabă» și rezumatele IA",
+    "bg": "YouTube: бутон „Попитай“ и обобщения с ИИ",
+    "el": "YouTube: κουμπί «Ρωτήστε» και περιλήψεις AI",
+    "hr": "YouTube: gumb «Pitaj» i sažeci umjetne inteligencije",
+    "ca": "YouTube: botó «Pregunta» i resums d'IA",
+    "ms": "YouTube: butang «Tanya» dan ringkasan AI",
+}
+for _lang, _text in YOUTUBE.items():
+    EXTRA[_lang].append(_text)   # "nb" shares the list of "no"
+
 for _lang, _strings in EXTRA.items():
     LANGS[_lang] = list(LANGS[_lang]) + _strings
 

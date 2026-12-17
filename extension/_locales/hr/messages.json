@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Provjeravaj ažuriranja na GitHubu"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: gumb «Pitaj» i sažeci umjetne inteligencije"
   }
 }

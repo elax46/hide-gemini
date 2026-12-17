@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Έλεγχος για ενημερώσεις στο GitHub"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: κουμπί «Ρωτήστε» και περιλήψεις AI"
   }
 }

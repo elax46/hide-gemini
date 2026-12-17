@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "ตรวจสอบการอัปเดตบน GitHub"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: ปุ่ม “ถาม” และสรุปด้วย AI"
   }
 }

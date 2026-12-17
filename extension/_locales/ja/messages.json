@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "GitHub で更新を確認する"
+  },
+  "l_youtubeai": {
+    "message": "YouTube の「質問」ボタンと AI 要約"
   }
 }

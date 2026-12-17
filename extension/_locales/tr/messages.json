@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "GitHub'da güncellemeleri denetle"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: «Sor» düğmesi ve yapay zeka özetleri"
   }
 }

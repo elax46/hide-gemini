@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "التحقق من التحديثات على GitHub"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: زر «اسأل» وملخصات الذكاء الاصطناعي"
   }
 }

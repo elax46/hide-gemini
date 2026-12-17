@@ -41,8 +41,19 @@ var HG_RULES = (function () {
     },
     drive: {
       panel,
-      askbutton: [entry, ...askWrappers],
+      askbutton: [
+        entry, ...askWrappers,
+        '#WWNEkf',  // header "Ask Gemini" icon
+        '#bPjCde',  // header "Try Gemini" icon
+        // The name "Gemini" is not translated, so this works in any language.
+        '[role="banner"] :is(button, [role="button"], a)[aria-label*="Gemini" i]',
+        '[role="banner"] :is(button, [role="button"], a)[data-tooltip*="Gemini" i]'
+      ],
       drivechip: [
+        '[data-test-id="help-me-organize-chip-container"]',
+        '[data-target="aioButton"]',
+        '.TLiyPe',                   // Gemini button in the file viewer header
+        '#viewer-sidekick-button',
         '#askGemini',
         '[role="main"] button[aria-label="Ask Gemini"]',
         '[role="main"] [role="button"][aria-label="Ask Gemini"]',
@@ -84,6 +95,19 @@ var HG_RULES = (function () {
       // name, so content.js finds it by geometry and tags it data-hg-sidebar.
       sidebar: ['[data-hg-sidebar]'],
       webonly: [] // handled by a redirect in content.js, not by hiding
+    },
+    youtube: {
+      // Class names, not labels, so these work in every language.
+      // Taken from Stevo's AI Blocklist (MIT, see THIRD_PARTY_NOTICES.md).
+      youtubeai: [
+        'yt-button-view-model:has(> .you-chat-entrypoint-button)',  // "Ask" button under the video
+        '.you-chat-entrypoint-button',
+        'ytd-menu-service-item-renderer:has([d^="M480-80q0-83-31.5-156T363-363q-54-54"])',  // "Ask" in the ... menu
+        '.ytp-suggested-action-badge[aria-label="Ask about this video"]',
+        'yt-video-description-youchat-section-view-model',
+        '#video-summary',
+        'ytd-talk-to-recs-flow-renderer'
+      ]
     },
     chat: {
       panel,
@@ -141,5 +165,6 @@ function hgSiteFor(hostname) {
   if (hostname === 'chat.google.com') return 'chat';
   if (hostname === 'meet.google.com') return 'meet';
   if (hostname === 'calendar.google.com') return 'calendar';
+  if (hostname === 'www.youtube.com') return 'youtube';
   return 'search';
 }

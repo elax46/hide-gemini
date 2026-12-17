@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Se etter oppdateringer på GitHub"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: knappen «Spør» og KI-sammendrag"
   }
 }

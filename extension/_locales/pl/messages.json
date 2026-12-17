@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Sprawdzaj aktualizacje na GitHubie"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: przycisk „Zapytaj” i podsumowania AI"
   }
 }

@@ -33,7 +33,7 @@ test('every setting is used by at least one site', () => {
 
 test('hgSiteFor maps every Google host to a rule set', () => {
   for (const host of ['docs.google.com', 'drive.google.com', 'mail.google.com', 'chat.google.com',
-    'meet.google.com', 'calendar.google.com', 'www.google.it', 'www.google.co.uk']) {
+    'meet.google.com', 'calendar.google.com', 'www.youtube.com', 'www.google.it', 'www.google.co.uk']) {
     assert.ok(shared.HG_RULES[shared.hgSiteFor(host)], host);
   }
 });

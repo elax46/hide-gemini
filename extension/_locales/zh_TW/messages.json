@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "在 GitHub 上檢查更新"
+  },
+  "l_youtubeai": {
+    "message": "YouTube「提問」按鈕和 AI 摘要"
   }
 }

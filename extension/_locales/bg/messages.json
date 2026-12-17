@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Проверка за актуализации в GitHub"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: бутон „Попитай“ и обобщения с ИИ"
   }
 }

@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Periksa pembaruan di GitHub"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: tombol «Tanya» dan ringkasan AI"
   }
 }

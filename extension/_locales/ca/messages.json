@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Cerca actualitzacions a GitHub"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: botó «Pregunta» i resums d'IA"
   }
 }

@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Auf GitHub nach Updates suchen"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: Schaltfläche „Fragen“ und KI-Zusammenfassungen"
   }
 }

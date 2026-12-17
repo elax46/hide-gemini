@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Kiểm tra bản cập nhật trên GitHub"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: nút «Hỏi» và bản tóm tắt AI"
   }
 }

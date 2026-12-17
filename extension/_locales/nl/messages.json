@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Op GitHub naar updates zoeken"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: knop ‘Vragen’ en AI-samenvattingen"
   }
 }

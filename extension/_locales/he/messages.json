@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "בדיקת עדכונים ב-GitHub"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: כפתור “שאלה” וסיכומי AI"
   }
 }

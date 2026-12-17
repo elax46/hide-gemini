@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Frissítések keresése a GitHubon"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: „Kérdezés” gomb és MI-összefoglalók"
   }
 }

@@ -32,6 +32,6 @@ test('the update check has a repository to look at and a background script', () 
 
 test('content scripts run only on Google sites over https', () => {
   for (const c of manifest.content_scripts) {
-    for (const m of c.matches) assert.match(m, /^https:\/\/[a-z.]*google\.[a-z.]+\//, m);
+    for (const m of c.matches) assert.match(m, /^https:\/\/([a-z.]*google\.[a-z.]+|www\.youtube\.com)\//, m);
   }
 });

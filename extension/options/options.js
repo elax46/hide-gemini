@@ -28,7 +28,8 @@
     { title: 'Google Drive', items: ['drivechip', 'drivemenu'] },
     { title: 'Gmail', items: ['compose', 'gmailsummary', 'smartreply'] },
     { title: 'Google Search', items: ['overview', 'aimode', 'sidebar', 'webonly'] },
-    { title: 'Chat, Meet, Calendar', items: ['chatai', 'meetai', 'calendarai'] }
+    { title: 'Chat, Meet, Calendar', items: ['chatai', 'meetai', 'calendarai'] },
+    { title: 'YouTube', items: ['youtubeai'] }
   ];
 
   const status = document.getElementById('status');

@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Kontrolovať aktualizácie na GitHube"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: tlačidlo „Opýtať sa“ a zhrnutia AI"
   }
 }

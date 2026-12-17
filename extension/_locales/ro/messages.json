@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Caută actualizări pe GitHub"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: butonul «Întreabă» și rezumatele IA"
   }
 }

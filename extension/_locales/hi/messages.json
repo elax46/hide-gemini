@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "GitHub पर अपडेट जाँचें"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: “पूछें” बटन और AI सारांश"
   }
 }

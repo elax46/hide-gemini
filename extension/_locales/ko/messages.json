@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "GitHub에서 업데이트 확인"
+  },
+  "l_youtubeai": {
+    "message": "YouTube '질문' 버튼 및 AI 요약"
   }
 }

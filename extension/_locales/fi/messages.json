@@ -158,5 +158,8 @@
   },
   "checkUpdates": {
     "message": "Tarkista päivitykset GitHubista"
+  },
+  "l_youtubeai": {
+    "message": "YouTube: ”Kysy”-painike ja tekoälytiivistelmät"
   }
 }

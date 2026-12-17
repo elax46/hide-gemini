@@ -20,6 +20,7 @@ var HG_DEFAULTS = {
   meetai: true,       // Meet Gemini buttons
   calendarai: true,   // Calendar Gemini buttons
   sidebar: true,      // google.com home page: left rail (logo + new-chat icon)
+  youtubeai: true,    // YouTube "Ask" button, AI summaries and prompts
   webonly: false      // Search: open the plain "Web" results view
 };
 
