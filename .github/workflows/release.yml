@@ -77,7 +77,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ steps.version.outputs.tag }}
         run: |
-          gh release create "$TAG" dist/*.zip \
+          gh release create "$TAG" \
+            dist/hide-gemini-chrome.zip dist/hide-gemini-edge.zip \
+            dist/hide-gemini-firefox.zip dist/hide-gemini-safari.zip \
             --target "$GITHUB_SHA" \
             --title "$TAG" \
             --generate-notes

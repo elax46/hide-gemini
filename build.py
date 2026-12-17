@@ -39,20 +39,17 @@ def main():
             manifest["background"] = {"scripts": ["js/update.js", "js/background.js"]}
         if settings:
             manifest["browser_specific_settings"] = settings
-        # Keep versioned archives and publish stable names used by README links.
-        filenames = (
-            f"hide-gemini-{browser}-{base['version']}.zip",
-            f"hide-gemini-{browser}.zip",
-        )
-        for filename in filenames:
-            out = DIST / filename
-            with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as archive:
-                archive.writestr("manifest.json", json.dumps(manifest, indent=2) + "\n")
-                for path in sorted(SOURCE.rglob("*")):
-                    name = path.relative_to(SOURCE).as_posix()
-                    if path.is_file() and name != "manifest.json" and not path.name.startswith("."):
-                        archive.write(path, name)
-            print(out.relative_to(ROOT))
+        # One archive per browser, without the version in the name, so that the
+        # download links in the README (releases/latest/download/<name>) never
+        # change. The version is in the manifest and in the release tag.
+        out = DIST / f"hide-gemini-{browser}.zip"
+        with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as archive:
+            archive.writestr("manifest.json", json.dumps(manifest, indent=2) + "\n")
+            for path in sorted(SOURCE.rglob("*")):
+                name = path.relative_to(SOURCE).as_posix()
+                if path.is_file() and name != "manifest.json" and not path.name.startswith("."):
+                    archive.write(path, name)
+        print(out.relative_to(ROOT))
 
 
 if __name__ == "__main__":
